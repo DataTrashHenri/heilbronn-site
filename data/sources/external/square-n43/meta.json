@@ -1,1 +1,5 @@
-{"ref": "Discovery lab computational search; certified as a strict local maximum in exact/interval arithmetic. Paper, data and certificates: https://github.com/NERD-NEH007/heilbronn-discovery-lab", "credit": "Ethan Hendren, November 2026", "note": "Found by computational search (growth ladders, symmetrization, SLP refinement); coordinates are the certified polished optimum truncated toward zero to 30 decimals."}
+{
+  "ref": "Ryzen numerical search, seed 10126775268277933783, trial 26118, polish from softmin-opencl parent=907857eb5a709bd896146f11bc7fbb80a3836809bbe35dfe4cffe9da16f40ae9 batch=2183 lane=16 size=32 steps=8 version=1",
+  "credit": "Henri Roeck, November 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
+}

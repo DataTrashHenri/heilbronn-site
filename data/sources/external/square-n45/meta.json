@@ -1,1 +1,5 @@
-{"ref": "Discovery lab computational search. Paper, data and certificates: https://github.com/NERD-NEH007/heilbronn-discovery-lab", "credit": "Ethan Hendren, November 2026", "note": "Found by basin hopping and symmetric seeding; coordinates are the certified polished optimum truncated toward zero to 30 decimals."}
+{
+  "ref": "Ryzen numerical search, seed 16466842051826783850, trial 741673, polish from softmin-opencl parent=97a86bbc36bfe01ade5b2823e891c202fd1ce3935c439c6563694cda378a762b batch=62710 lane=20 size=32 steps=8 version=1",
+  "credit": "Henri Roeck, November 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
+}
