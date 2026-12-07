@@ -5,65 +5,65 @@
  "frame": "unit-disk",
  "points": [
   [
-   "-0.67268693856959258043",
-   "-0.73992721444603534546"
+   "-0.943991985898326",
+   "-0.32996837812089597"
   ],
   [
-   "-0.22967128187133573069",
-   "-0.96418972792706869601"
+   "0.6244716618314246",
+   "0.7810474656315702"
   ],
   [
-   "0.39619944440120648448",
-   "-0.91816447342302200643"
+   "0.948249652414542",
+   "0.31752574178434745"
   ],
   [
-   "0.82006533968311490223",
-   "-0.57226990017859347137"
+   "-0.6386325468678056",
+   "0.7695118388180522"
   ],
   [
-   "0.99848128900198207524",
-   "-0.05509188245958045876"
+   "-0.9843347217334563",
+   "0.17269698283694435"
   ],
   [
-   "0.8257461094194312734",
-   "0.54822813858378471874"
+   "0.9263070763247864",
+   "-0.3701376020743852"
   ],
   [
-   "0.46240714608647409673",
-   "0.88666771185611704023"
+   "0.6284577456237976",
+   "-0.7778437259279359"
   ],
   [
-   "-0.05291813810689295627",
-   "0.94912169958399561497"
+   "-0.11921334656057944",
+   "0.9928686610029682"
   ],
   [
-   "-0.68237494163119927215",
-   "0.7310023522765281001"
+   "-0.48935578500225846",
+   "-0.8720842365762744"
   ],
   [
-   "-0.92154605029199105772",
-   "0.38826907833515543803"
+   "-0.04359264977117877",
+   "-0.9990493886119581"
   ],
   [
-   "-0.90910069422551298412",
-   "-0.27779175243430825892"
+   "0.31319781041324163",
+   "0.18130605571080466"
   ],
   [
-   "0.28351094471999088719",
-   "0.1890215378601355356"
+   "-0.1706625529442771",
+   "0.31912230775604067"
   ],
   [
-   "-0.20657570601005120769",
-   "0.14415565801545560109"
+   "-0.452273866547204",
+   "-0.25203970593212255"
   ],
   [
-   "-0.07959979121993593365",
-   "-0.33131777916193205779"
+   "0.251596419291155",
+   "-0.4525206133727467"
   ]
  ],
  "value": {
-  "decimal": "0.0241461129514086244221720515237",
-  "fraction": "758572510608946946394281560166323724043/10000000000000000000000000000000000000000",
+  "decimal": "0.0244194248646005686469516686000",
+  "fraction": "383579428797585389565867396079451/5000000000000000000000000000000000",
   "scale": "1/pi",
   "exact_text": null,
   "exact_sympy": null,
@@ -72,25 +72,25 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "David Cantrell",
-   "date": "2006–2007"
+   "name": "Nathan Sudermann-Merx",
+   "date": "December 2026"
   },
   "proved": null,
   "trivial": false
  },
  "proof": null,
  "coordinates_source": {
-  "kind": "reconstructed",
-  "ref": "heilbronn-site search/attack.py (circle variant)",
-  "note": "re-derived by basin hopping with trust-region SLP polish at the published value; the published coordinates were not preserved",
-  "basis": "value"
+  "kind": "external",
+  "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
+  "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero (20 decimals) and checked exactly inside the disk.",
+  "basis": null
  },
- "coordinates_reconstructed": true,
+ "coordinates_reconstructed": false,
  "symmetry": {
-  "group": "D1",
-  "order": 2,
+  "group": "C1",
+  "order": 1,
   "approx": false,
-  "label": "Mirror symmetric",
+  "label": "Not symmetric",
   "reported": null
  },
  "notes": [
@@ -104,14 +104,14 @@
  "verify": {
   "n": 14,
   "triples_checked": 364,
-  "value": "0.0241461129514086244221720515237",
-  "value_fraction": "758572510608946946394281560166323724043/10000000000000000000000000000000000000000",
+  "value": "0.0244194248646005686469516686000",
+  "value_fraction": "383579428797585389565867396079451/5000000000000000000000000000000000",
   "min_triple": [
-   3,
-   7,
+   2,
+   10,
    11
   ],
-  "num_min_ties": 24,
+  "num_min_ties": 16,
   "feasible": true,
   "violations": [],
   "hull_vertex_count": null,
