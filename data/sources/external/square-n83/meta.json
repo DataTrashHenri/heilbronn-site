@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 18394247839227090856, trial 1246, dense from candidates/n082.txt add (-0.034385916722767,0.32502933058997)",
-  "credit": "Henri Roeck, November 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+  "ref": "Heilbronn-Qwen-Lab size-rotation search, night of 2026-12-06 (run r17-n83, seed 93083, Intel Arc B580 dense screen)",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by GPU dense-screen search with softmin polishing from the then-best configuration. Beats the current record by about 7e-21 (a tie to 12 decimals); the exact difference is certified in the lab's certificates."
 }
