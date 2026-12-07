@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 15,
+ "frame": "unit-disk",
+ "points": null,
+ "value": {
+  "decimal": null,
+  "fraction": null,
+  "exact_text": null,
+  "exact_sympy": null,
+  "minimal_polynomial": null,
+  "reported": "0.02229427231706078"
+ },
+ "status": "record",
+ "credit": {
+  "found": null,
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": null,
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "label": null,
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn"
+ ],
+ "verify": null
+}

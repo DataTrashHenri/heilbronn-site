@@ -152,7 +152,8 @@ def _detect(points, center, rot_orders, mirror_angles, tol=TOL):
 def detect_symmetry(variant, points, tol=None):
     """Detect the configuration's symmetry group within the container's
     symmetry group (square: D4, triangle: D3 in the equilateral frame,
-    convex: the hull's own symmetries about the centroid).
+    convex: the hull's own symmetries about the centroid, circle: O(2)
+    about the disk's center, i.e. any rotation order and mirror axis).
 
     Runs at the strict tolerance first; if nothing is found, retries at a
     relaxed tolerance and marks the result "approx" — polished optima are
@@ -187,10 +188,13 @@ def _detect_at(variant, points, tol):
                                   [math.pi / 2, math.pi / 2 + math.pi / 3,
                                    math.pi / 2 - math.pi / 3], tol)
         points = eq  # axes/center are reported in the equilateral frame
-    else:  # convex
+    else:  # convex, circle
         n = len(points)
-        cx = sum(p[0] for p in points) / n
-        cy = sum(p[1] for p in points) / n
+        if variant == "circle":
+            cx, cy = 0.0, 0.0  # the container's center is fixed
+        else:
+            cx = sum(p[0] for p in points) / n
+            cy = sum(p[1] for p in points) / n
         center = (cx, cy)
         # Candidate mirror axes: through each point and through each pair
         # midpoint direction; candidate rotation orders: divisors of hull

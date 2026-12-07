@@ -5,7 +5,8 @@ including the dark-mode variants (prefers-color-scheme applies to SVG loaded
 via <img> too). Site CSS never needs to reach inside.
 
 Layer structure the viewer depends on:
-    g.domain    — container outline
+    g.domain    — container outline (a <circle> for the circle variant,
+                  a <polygon> otherwise)
     g.mintris   — <polygon class="mintri cc-K" data-tri="i,j,k" data-cc="K">
     g.points    — <circle data-idx="i">
     g.sym       — display:none; symmetry axes (line.sym-axis) + rotation marker
@@ -84,6 +85,13 @@ def _triangle_tf():
     return tf
 
 
+def _circle_tf():
+    # Unit-radius disk centered at the origin -> canvas.
+    s = (SIZE - 2 * PAD) / 2
+    c = SIZE / 2
+    return lambda x, y: (c + x * s, c - y * s)
+
+
 def _convex_tf(points):
     xs = [p[0] for p in points]
     ys = [p[1] for p in points]
@@ -101,6 +109,8 @@ def transform_for(variant, points):
         return _square_tf()
     if variant == "triangle":
         return _triangle_tf()
+    if variant == "circle":
+        return _circle_tf()
     return _convex_tf(points)
 
 
@@ -115,6 +125,11 @@ def _poly(pts, **attrs):
 
 
 def domain_outline(variant, points, tf):
+    if variant == "circle":
+        cx, cy = tf(0, 0)
+        r = tf(1, 0)[0] - cx
+        return (f'<circle class="outline" cx="{_fmt(cx)}" cy="{_fmt(cy)}" '
+                f'r="{_fmt(r)}"/>')
     if variant == "square":
         corners = [(0, 0), (1, 0), (1, 1), (0, 1)]
     elif variant == "triangle":

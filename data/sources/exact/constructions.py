@@ -1,7 +1,8 @@
 """Symbolic/trivial configurations emitted as 30-decimal literals.
 
 Only configurations whose exact description is beyond doubt live here:
-the trivial small-n cases and the regular polygons for the convex variant.
+the trivial small-n cases, the regular polygons for the convex variant, and
+the inscribed regular polygons (with or without center) for the circle.
 Everything else that lacks published coordinates goes through the
 reconstruction pipeline instead.
 """
@@ -99,6 +100,20 @@ CONSTRUCTIONS = {
     ("convex", 4): {"points": regular_polygon(4), "note": "square (any parallelogram)"},
     ("convex", 5): {"points": regular_polygon(5), "note": "regular pentagon"},
     ("convex", 6): {"points": regular_polygon(6), "note": "regular hexagon"},
+    # Circle: inscribed in the unit-radius disk. Truncating each coordinate
+    # toward zero moves every vertex radially inward, so the literals stay
+    # exactly inside x² + y² ≤ 1.
+    ("circle", 3): {"points": regular_polygon(3), "note": "inscribed equilateral triangle"},
+    ("circle", 4): {"points": regular_polygon(4), "note": "inscribed square"},
+    ("circle", 5): {"points": regular_polygon(5), "note": "inscribed regular pentagon"},
+    ("circle", 6): {"points": regular_polygon(6), "note": "inscribed regular hexagon"},
+    ("circle", 7): {"points": regular_polygon(7), "note": "inscribed regular heptagon"},
+    ("circle", 8): {"points": regular_polygon(7) + [["0", "0"]],
+                    "note": "inscribed regular heptagon plus its center"},
+    ("circle", 10): {"points": regular_polygon(9) + [["0", "0"]],
+                     "note": ("inscribed regular nonagon plus its center; the "
+                              "tenth point may sit anywhere in a small central "
+                              "region")},
 }
 
 

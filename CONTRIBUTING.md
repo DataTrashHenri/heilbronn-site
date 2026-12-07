@@ -19,9 +19,9 @@ data/sources/external/<variant>-nNN/
 └── exact.json         optional: minimal polynomial of the value
 ```
 
-`<variant>` is `square`, `triangle`, or `convex`. `NN` is the point count,
-zero-padded to two digits: `triangle-n15`, `square-n07`, `square-n100`.
-All three tables take n = 3 to 100. `coordinates.txt` must contain
+`<variant>` is `square`, `triangle`, `convex`, or `circle`. `NN` is the
+point count, zero-padded to two digits: `triangle-n15`, `square-n07`,
+`circle-n100`. All four tables take n = 3 to 100. `coordinates.txt` must contain
 exactly `NN` points.
 
 A PR may add or change any number of these directories. It should not
@@ -50,10 +50,14 @@ Format rules:
     minimum area.
   - `convex`: any coordinates. The region is the convex hull of the points
     and the value is normalized by its area.
+  - `circle`: the unit-radius disk x² + y² ≤ 1, centered at the origin.
+    The site reports values for a unit-area disk, so they are the raw
+    minimum area divided by π.
 - Feasibility is checked exactly. `0.99999…` to 200 places is inside the
   square; `1.0000000001` is not. When you round, truncate toward zero. That
-  keeps square coordinates inside [0, 1] and keeps x + y ≤ 1 in the
-  triangle.
+  keeps square coordinates inside [0, 1], keeps x + y ≤ 1 in the
+  triangle, and keeps x² + y² ≤ 1 in the circle (truncating both
+  coordinates of a boundary point moves it radially inward).
 
 Use at least 15 decimal places; 30 is better. The site ranks sources by the
 exact value of the numbers as written, so 30 digits of a converged optimum
@@ -86,7 +90,9 @@ warns when this is likely.
 
 If you know the exact value, give its minimal polynomial as a list of
 integer coefficients, constant term first. The polynomial is for the
-normalized value A that the site reports.
+normalized value A that the site reports, except in the circle, where A is
+π times an algebraic number: there the polynomial is for πA, the raw
+minimum area in the unit-radius disk.
 
 ```json
 {

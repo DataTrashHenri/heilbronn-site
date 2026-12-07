@@ -12,6 +12,7 @@ DOMAIN_LINE = {
     "square": "unit square [0,1]^2; value = min triangle area",
     "triangle": "triangle (0,0),(1,0),(0,1); value = min 2*area (normalized to unit-area domain)",
     "convex": "convex hull of the points; value = min triangle area / hull area (scale-invariant)",
+    "circle": "unit-radius disk x^2 + y^2 <= 1; value = min triangle area / pi",
 }
 
 
@@ -80,7 +81,7 @@ def write_downloads(docs):
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("README.txt",
-                   "Best known Heilbronn configurations (square, triangle, convex),\n"
+                   "Best known Heilbronn configurations (square, triangle, convex, circle),\n"
                    "collected at https://math.tejstead.com/heilbronn/ .\n"
                    "See ATTRIBUTION in each points.json (coordinates_source) and\n"
                    "https://math.tejstead.com/heilbronn/methods/ for provenance.\n")

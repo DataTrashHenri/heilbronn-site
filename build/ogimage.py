@@ -73,6 +73,12 @@ def _draw_figure(img, svg_text):
         outline = _pts(poly.get("points"), scale, ox, oy)
         draw.line(outline + outline[:1], fill=DOMAIN, width=round(2.5 * scale) or 1,
                   joint="curve")
+    for c in groups["domain"].iter(f"{NS}circle"):   # circle variant
+        cx = ox + float(c.get("cx")) * scale
+        cy = oy + float(c.get("cy")) * scale
+        r = float(c.get("r")) * scale
+        draw.ellipse((cx - r, cy - r, cx + r, cy + r), outline=DOMAIN,
+                     width=round(2.5 * scale) or 1)
     for c in groups["points"].iter(f"{NS}circle"):
         cx = ox + float(c.get("cx")) * scale
         cy = oy + float(c.get("cy")) * scale

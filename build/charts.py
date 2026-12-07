@@ -1,7 +1,7 @@
 """Build-time SVG charts for the trends page. Self-contained like the
 figures: styling and dark-mode variants live inside each SVG, series colors
-are the first three validated categorical slots (all-pairs safe for three
-series), marks follow the dataviz specs (2px lines, 8px-diameter markers,
+are the first four validated categorical slots, in the palette's fixed
+order, marks follow the dataviz specs (2px lines, 8px-diameter markers,
 recessive grid, direct labels + native <title> tooltips)."""
 
 import math
@@ -15,6 +15,7 @@ SERIES = {
     "square": ("#2a78d6", "#3987e5"),
     "triangle": ("#eb6834", "#d95926"),
     "convex": ("#1baf7a", "#199e70"),
+    "circle": ("#eda100", "#c98500"),
 }
 
 STYLE = (
@@ -104,7 +105,7 @@ def build_charts(docs):
         return float(s) if s else None
 
     a_series, a2_series, tie_series = {}, {}, {}
-    for v in ("square", "triangle", "convex"):
+    for v in SERIES:
         a, a2, t = [], [], []
         for n in range(3, max(N_MAX.values()) + 1):
             d = docs.get((v, n))

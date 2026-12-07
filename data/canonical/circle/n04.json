@@ -1,0 +1,80 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 4,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "0.000000000000000000000000000000",
+   "1.000000000000000000000000000000"
+  ],
+  [
+   "-1.000000000000000000000000000000",
+   "0.000000000000000000000000000000"
+  ],
+  [
+   "0.000000000000000000000000000000",
+   "-1.000000000000000000000000000000"
+  ],
+  [
+   "1.000000000000000000000000000000",
+   "0.000000000000000000000000000000"
+  ]
+ ],
+ "value": {
+  "decimal": "0.318309886183790671537767526745",
+  "fraction": "1/1",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": "1/pi",
+  "minimal_polynomial": null,
+  "exact_display": "1/π",
+  "exact_decimal": "0.318309886183790671537767526745028724068919291",
+  "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mn>1</mn></mrow><mrow><mi>π</mi></mrow></mfrac></math>"
+ },
+ "status": "record",
+ "credit": {
+  "found": null,
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": {
+  "kind": "exact-construction",
+  "ref": "data/sources/exact/constructions.py",
+  "note": "inscribed square",
+  "basis": null
+ },
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "group": "D4",
+  "order": 8,
+  "approx": false,
+  "label": "4-fold dihedral symmetry",
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn"
+ ],
+ "verify": {
+  "n": 4,
+  "triples_checked": 4,
+  "value": "0.318309886183790671537767526745",
+  "value_fraction": "1/1",
+  "min_triple": [
+   0,
+   1,
+   2
+  ],
+  "num_min_ties": 4,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

@@ -204,6 +204,34 @@
    "id": "10.5281/zenodo.24426026",
    "url": "https://doi.org/10.5281/zenodo.24426026",
    "title": "E. Hendren, Certificate trace and checker for the computer-assisted proof of Heilbronn's problem for ten points in a triangle, Zenodo dataset (November 2026)"
+  },
+  "friedman-circles": {
+   "kind": "web",
+   "url": "https://web.archive.org/web/20110311004102/http://www2.stetson.edu/~efriedma/heilcirc/",
+   "title": "E. Friedman, The Heilbronn Problem for Circles, Erich's Packing Center (2007; archived copy)"
+  },
+  "mathworld-heilbronn": {
+   "kind": "web",
+   "url": "https://mathworld.wolfram.com/HeilbronnTriangleProblem.html",
+   "title": "E. W. Weisstein, Heilbronn Triangle Problem, MathWorld (circle constants credited to Friedman 2007 and D. Cantrell 2007)"
+  },
+  "hendren-2026-disk8": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.24616992",
+   "url": "https://doi.org/10.5281/zenodo.24616992",
+   "title": "E. Hendren, Eight points in a disk: the Heilbronn value ½ sin(π/7), Zenodo (November 2026)"
+  },
+  "hendren-2026-disk9": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.24697754",
+   "url": "https://doi.org/10.5281/zenodo.24697754",
+   "title": "E. Hendren, Nine points in a disk: Heilbronn's problem and exact pair-marginal certificates, Zenodo (November 2026)"
+  },
+  "hendren-2026-disk10": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.24865651",
+   "url": "https://doi.org/10.5281/zenodo.24865651",
+   "title": "E. Hendren, Ten points in a disk: a proof of optimality for Heilbronn's problem, Zenodo (December 2026)"
   }
  },
  "by_config": {
@@ -297,6 +325,65 @@
   "triangle/10": [
    "hendren-2026-triangle10",
    "hendren-2026-triangle10-trace"
+  ],
+  "circle/3": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/4": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/5": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/6": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/7": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/8": [
+   "friedman-circles",
+   "mathworld-heilbronn",
+   "hendren-2026-disk8"
+  ],
+  "circle/9": [
+   "friedman-circles",
+   "mathworld-heilbronn",
+   "hendren-2026-disk9"
+  ],
+  "circle/10": [
+   "friedman-circles",
+   "mathworld-heilbronn",
+   "hendren-2026-disk10"
+  ],
+  "circle/11": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/12": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/13": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/14": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/15": [
+   "friedman-circles",
+   "mathworld-heilbronn"
+  ],
+  "circle/16": [
+   "friedman-circles",
+   "mathworld-heilbronn"
   ]
  },
  "proofs": {
@@ -312,7 +399,10 @@
   "convex/8": "palomar-2026-heilbronn-convex-3-8",
   "triangle/9": "hendren-2026-triangle9",
   "triangle/8": "hendren-2026-triangle8",
-  "triangle/10": "hendren-2026-triangle10"
+  "triangle/10": "hendren-2026-triangle10",
+  "circle/8": "hendren-2026-disk8",
+  "circle/9": "hendren-2026-disk9",
+  "circle/10": "hendren-2026-disk10"
  },
  "numerical": {
   "square/9": "sudermann-merx-2026-square",

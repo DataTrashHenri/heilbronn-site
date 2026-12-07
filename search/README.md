@@ -17,5 +17,9 @@ alone.
   build's verifier is a library version of `verify_a.py`.
 - `render.py`, `gifseed.py`: figures and seeds for reconstruction
 
+Variants: `square`, `triangle`, `convex`, `circle` (unit-radius disk; the
+disk constraint is linearized in `fastheil.py`'s LP, and `heil.polish`
+delegates to it). Example: `python attack.py circle 12 120`.
+
 The reconstruction pipeline built on these lives in `reconstruct/` at the
 repo root.

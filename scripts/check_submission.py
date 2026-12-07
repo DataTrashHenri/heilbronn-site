@@ -37,7 +37,7 @@ from fractions import Fraction
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from build.vendor.verify_exact import verify, fraction_to_30sig  # noqa: E402
+from build.vendor.verify_exact import verify, fraction_to_30sig, PI  # noqa: E402
 from build.derive import (detect_symmetry, symmetry_label,  # noqa: E402
                           minimal_triangles, congruence_classes)
 from build.ingest import N_MAX  # noqa: E402
@@ -47,7 +47,7 @@ from build.ingest import N_MAX  # noqa: E402
 SUBMISSION_ROOTS = {
     "data/sources/external": "ref",
 }
-DIR_RE = re.compile(r"^(square|triangle|convex)-n(\d{2,3})$")
+DIR_RE = re.compile(r"^(square|triangle|convex|circle)-n(\d{2,3})$")
 NUM_RE = re.compile(r"^-?\d{1,6}(\.\d{1,200})?$")
 MAX_COORD_BYTES = 64 * 1024
 MAX_META_BYTES = 8 * 1024
@@ -55,6 +55,12 @@ MAX_POINTS = 100
 META_KEYS = {"ref": (True, 300), "credit": (False, 300), "note": (False, 2000)}
 MAX_POLY_DEGREE = 64
 MAX_COEFF_BITS = 4096
+
+
+def display_value(variant, frac):
+    """30-digit normalized value. The circle's exact rational is the raw
+    minimal area in the unit-radius disk; the normalized value is that / pi."""
+    return fraction_to_30sig(frac / PI if variant == "circle" else frac)
 
 
 def fail(problems, msg):
@@ -216,7 +222,7 @@ def check_dir(dirpath, base=None):
 
     m = DIR_RE.match(dirpath.name)
     if not m:
-        fail(problems, "directory name must be `<square|triangle|convex>-nNN` "
+        fail(problems, "directory name must be `<square|triangle|convex|circle>-nNN` "
                        "(`-n100` for n = 100)")
         return res
     variant, n = m.group(1), int(m.group(2))
@@ -258,7 +264,7 @@ def check_dir(dirpath, base=None):
         return res
 
     value = v["_value"]
-    res["value_30sig"] = fraction_to_30sig(value)
+    res["value_30sig"] = v["value"]
     fpoints = [(float(x), float(y)) for x, y in points]
     sym = detect_symmetry(variant, fpoints)
     res["symmetry"] = symmetry_label(sym, variant) + f" ({sym['group']})" + \
@@ -312,7 +318,7 @@ def check_dir(dirpath, base=None):
         if prev is not None and value < prev:
             fail(problems,
                  f"replaces this directory's previous coordinates (exact value "
-                 f"`{fraction_to_30sig(prev)}`) with a value "
+                 f"`{display_value(variant, prev)}`) with a value "
                  f"{float((prev - value) / prev):.4%} lower — overwriting a better "
                  f"configuration is refused. Improvements only; worse-but-authentic "
                  f"coordinates need a maintainer-reviewed PR that keeps the better "

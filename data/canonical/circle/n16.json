@@ -1,0 +1,45 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 16,
+ "frame": "unit-disk",
+ "points": null,
+ "value": {
+  "decimal": null,
+  "fraction": null,
+  "exact_text": null,
+  "exact_sympy": null,
+  "minimal_polynomial": "976*x**5 + 3776*x**4 + 476*x**3 + 452*x**2 + 103*x - 9",
+  "reported": "0.021051",
+  "exact_poly": {
+   "poly": "976*x**5 + 3776*x**4 + 476*x**3 + 452*x**2 + 103*x - 9",
+   "near": 0.0661347643,
+   "which": "unique positive",
+   "note": "as listed on MathWorld from Friedman's circle page"
+  },
+  "exact_decimal": "0.0210513493006111324749997794384938291054332328",
+  "poly_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mn>976</mn><msup><mi>x</mi><mn>5</mn></msup><mo>+</mo><mn>3776</mn><msup><mi>x</mi><mn>4</mn></msup><mo>+</mo><mn>476</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>452</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>103</mn><mi>x</mi><mo>−</mo><mn>9</mn></mrow></math>"
+ },
+ "status": "record",
+ "credit": {
+  "found": null,
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": null,
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "label": null,
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn"
+ ],
+ "verify": null
+}

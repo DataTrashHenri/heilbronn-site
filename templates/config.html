@@ -18,12 +18,12 @@
   <div class="value-main">A =
     {% if exact_mathml %}{{ exact_mathml | safe }}
     {% elif exact_display %}<span class="exact-form">{{ exact_display }}</span>
-    {% elif poly_mathml %}the {{ poly_which or "real" }} root of {{ poly_mathml | safe }}
-    {% else %}the {{ poly_which or "real" }} root of <span class="poly">{{ poly }}</span>{% endif %}
+    {% elif poly_mathml %}{% if poly_over_pi %}r / π, where r is {% endif %}the {{ poly_which or "real" }} root of {{ poly_mathml | safe }}
+    {% else %}{% if poly_over_pi %}r / π, where r is {% endif %}the {{ poly_which or "real" }} root of <span class="poly">{{ poly }}</span>{% endif %}
   </div>
   <div class="value-dec">= <span class="digits">{{ exact_decimal }}</span>…</div>
   {% if poly_mathml and (exact_mathml or exact_display) %}
-  <div class="value-poly">root of {{ poly_mathml | safe }}{% if poly_note %} — {{ poly_note }}{% endif %}</div>
+  <div class="value-poly">{% if poly_over_pi %}πA is a {% endif %}root of {{ poly_mathml | safe }}{% if poly_note %} — {{ poly_note }}{% endif %}</div>
   {% elif poly and poly_note %}
   <div class="value-poly">{{ poly_note }}</div>
   {% endif %}

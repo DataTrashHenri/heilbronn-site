@@ -4,6 +4,7 @@ Value conventions (all in "normalized area" units, domain area = 1):
   square:   domain [0,1]^2 (area 1).          A = min|cross| / 2
   triangle: domain (0,0),(1,0),(0,1) (area 1/2, affine-invariant). A = min|cross|
   convex:   free points, region = convex hull scaled to area 1.    A = (min|cross|/2)/hullarea
+  circle:   unit-radius disk centered at the origin (area pi).   A = (min|cross|/2)/pi
 where cross(i,j,k) = 2 * signed area of triangle (p_i, p_j, p_k).
 """
 
@@ -73,6 +74,8 @@ def value(X, variant):
     if variant == "convex":
         cyc = hull_cycle(X)
         return (a / 2.0) / (poly_area2(X, cyc) / 2.0)
+    if variant == "circle":
+        return (a / 2.0) / np.pi
     raise ValueError(variant)
 
 
@@ -105,8 +108,9 @@ def random_config(n, variant, rng, boundary_bias=0.0):
                     else:
                         a[p] = (t, 1 - t)
         return a
-    if variant == "convex":
-        # points on/inside a circle; hull normalization happens in objective
+    if variant in ("convex", "circle"):
+        # points on/inside the unit circle; for convex the hull
+        # normalization happens in the objective
         ang = rng.random(n) * 2 * np.pi
         rad = np.sqrt(rng.random(n))
         if boundary_bias > 0:
@@ -127,6 +131,13 @@ def project(X, variant):
             X = X.copy()
             X[bad] -= ((s[bad] - 1.0) / 2.0)[:, None]  # orthogonal proj onto x+y=1
             X = np.clip(X, 0.0, None)
+        return X
+    if variant == "circle":
+        r = np.hypot(X[:, 0], X[:, 1])
+        bad = r > 1.0
+        if bad.any():
+            X = X.copy()
+            X[bad] /= r[bad][:, None]
         return X
     return X
 
@@ -155,6 +166,11 @@ def polish(X, variant, r0=0.05, tol=1e-12, max_outer=40, max_inner=120):
 
     Returns (X_opt, value). Orientations (signs) are re-fixed each outer round.
     """
+    if variant == "circle":
+        # The disk constraint lives only in the fast polish's LP.
+        from fastheil import polish_fast
+        return polish_fast(X, variant, r0=r0, tol=tol, max_outer=max_outer,
+                           max_inner=max_inner)
     X = X.copy().astype(float)
     n = len(X)
     T = triples(n)

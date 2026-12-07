@@ -1,0 +1,104 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 8,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "0.000000000000000000000000000000",
+   "1.000000000000000000000000000000"
+  ],
+  [
+   "-0.781831482468029808708444526674",
+   "0.623489801858733530525004884004"
+  ],
+  [
+   "-0.974927912181823607018131682993",
+   "-0.222520933956314404288902564496"
+  ],
+  [
+   "-0.433883739117558120475768332848",
+   "-0.900968867902419126236102319507"
+  ],
+  [
+   "0.433883739117558120475768332848",
+   "-0.900968867902419126236102319507"
+  ],
+  [
+   "0.974927912181823607018131682993",
+   "-0.222520933956314404288902564496"
+  ],
+  [
+   "0.781831482468029808708444526674",
+   "0.623489801858733530525004884004"
+  ],
+  [
+   "0",
+   "0"
+  ]
+ ],
+ "value": {
+  "decimal": "0.0690547418077537248543748119573",
+  "fraction": "13558866847423691264867760401449833049338679872456638051033/62500000000000000000000000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": "sin(pi/7)/(2*pi)",
+  "minimal_polynomial": null,
+  "exact_display": "sin(π/7) / (2π)",
+  "exact_decimal": "0.0690547418077537248543748119576229668801146857",
+  "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mrow><mi>sin</mi><mo>&#x2061;</mo><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>7</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow></mrow><mrow><mrow><mn>2</mn><mi>π</mi></mrow></mrow></mfrac></math>"
+ },
+ "status": "proven",
+ "credit": {
+  "found": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "November 2026"
+  },
+  "trivial": false
+ },
+ "proof": {
+  "id": "hendren-2026-disk8",
+  "title": "E. Hendren, Eight points in a disk: the Heilbronn value ½ sin(π/7), Zenodo (November 2026)",
+  "url": "https://doi.org/10.5281/zenodo.24616992"
+ },
+ "coordinates_source": {
+  "kind": "exact-construction",
+  "ref": "data/sources/exact/constructions.py",
+  "note": "inscribed regular heptagon plus its center",
+  "basis": null
+ },
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "group": "D7",
+  "order": 14,
+  "approx": false,
+  "label": "7-fold dihedral symmetry",
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn",
+  "hendren-2026-disk8"
+ ],
+ "verify": {
+  "n": 8,
+  "triples_checked": 56,
+  "value": "0.0690547418077537248543748119573",
+  "value_fraction": "13558866847423691264867760401449833049338679872456638051033/62500000000000000000000000000000000000000000000000000000000",
+  "min_triple": [
+   2,
+   5,
+   7
+  ],
+  "num_min_ties": 7,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

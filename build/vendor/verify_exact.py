@@ -14,6 +14,14 @@ denominator and works with Python integers, which is the same arithmetic
 without a gcd per operation. The only floating/decimal conversion happens
 at the very end, purely for display of the value as a 30-significant-digit
 decimal string.
+
+The circle variant is the one container whose area is irrational: points
+lie in the unit-radius disk x^2 + y^2 <= 1 (checked exactly) and the
+normalized value is min area / pi. Its exact rational is therefore the raw
+minimal area, reported as "value_fraction" together with
+"value_scale": "1/pi"; comparisons between circle configurations are exact
+because the factor is common. Only the 30-digit decimal involves pi, taken
+from a 100-digit constant.
 """
 
 import sys
@@ -23,12 +31,16 @@ import itertools
 from fractions import Fraction
 from decimal import Decimal, Context, ROUND_HALF_EVEN
 
-VARIANTS = ("square", "triangle", "convex")
+VARIANTS = ("square", "triangle", "convex", "circle")
 
 ZERO = Fraction(0)
 ONE = Fraction(1)
 # Exact rational representation of the relative tie tolerance 1e-9.
 TIE_FACTOR = ONE + Fraction(1, 10 ** 9)
+# pi to 100 decimals: the circle value's only non-rational ingredient. Its
+# error (< 1e-100) is far below the 30 significant digits displayed.
+PI = Fraction("3.1415926535897932384626433832795028841971693993751058209749445923"
+              "078164062862089986280348253421170679")
 
 
 def parse_points_text(text):
@@ -168,6 +180,12 @@ def check_feasibility(variant, points):
                 )
     elif variant == "convex":
         pass  # Points may be anywhere; the domain is their own hull.
+    elif variant == "circle":
+        for i, (x, y) in enumerate(points):
+            if x * x + y * y > ONE:
+                violations.append(
+                    "point %d: x^2 + y^2 = %s violates x^2 + y^2 <= 1"
+                    % (i, fraction_to_30sig(x * x + y * y)))
     return (len(violations) == 0, violations)
 
 
@@ -200,20 +218,24 @@ def verify(variant, points):
 
     # Normalize by the containing region's exact area.
     hull_vertex_count = None
+    scale = None
     if variant == "square":
         value = min_area  # region area is exactly 1
     elif variant == "triangle":
         value = 2 * min_area  # region area is exactly 1/2
+    elif variant == "circle":
+        value = min_area  # exact; the normalized value is min_area / pi
+        scale = "1/pi"
     else:  # convex
         hull = convex_hull(points)
         hull_vertex_count = len(hull)
         hull_area = polygon_area(hull)
         value = ZERO if hull_area == 0 else min_area / hull_area
 
-    return {
+    result = {
         "n": n,
         "triples_checked": triples_checked,
-        "value": fraction_to_30sig(value),
+        "value": fraction_to_30sig(value / PI if scale else value),
         "value_fraction": "%d/%d" % (value.numerator, value.denominator),
         "min_triple": list(min_triple),
         "num_min_ties": num_min_ties,
@@ -222,6 +244,11 @@ def verify(variant, points):
         "hull_vertex_count": hull_vertex_count,
         "_value": value,
     }
+    if scale:
+        # Only for the circle, so the other variants' output stays
+        # byte-identical to the upstream verifiers'.
+        result["value_scale"] = scale
+    return result
 
 
 def main(argv):

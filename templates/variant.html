@@ -17,12 +17,12 @@
       {%- if e.mathml %} {{ e.mathml | safe }} ={% elif e.exact_text %} <span class="exact-form">{{ e.exact_text }}</span> ={% endif %}
       <span class="digits">{{ e.dec }}</span>
     </p>
-    {% if e.poly_mathml %}<p class="entry-line entry-sym">Root of {{ e.poly_mathml | safe }}.</p>{% endif %}
+    {% if e.poly_mathml %}<p class="entry-line entry-sym">{% if slug == "circle" %}πA is a root of{% else %}Root of{% endif %} {{ e.poly_mathml | safe }}.</p>{% endif %}
     {% for line in e.credit_lines %}<p class="entry-line">{{ line | safe }}</p>{% endfor %}
     {% if e.symline %}<p class="entry-line entry-sym">{{ e.symline | capitalize }}.</p>{% endif %}
     <p class="entry-links">
       <a href="{{ base }}/{{ slug }}/{{ e.n }}/">details &amp; viewer</a> ·
-      <a href="{{ base }}/{{ slug }}/{{ e.n }}/points.txt">coordinates</a>
+      {% if e.fig %}<a href="{{ base }}/{{ slug }}/{{ e.n }}/points.txt">coordinates</a>{% else %}coordinates unavailable{% endif %}
       <span class="badge badge-{{ e.status }}">{{ status_labels.get(e.status, e.status) }}</span>
     </p>
   </div>

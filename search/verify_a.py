@@ -4,7 +4,9 @@
 Usage:
     python3 verify.py VARIANT FILE
 
-VARIANT is one of: square, triangle, convex.
+VARIANT is one of: square, triangle, convex, circle.
+Circle: unit-radius disk x^2 + y^2 <= 1; value = min area / pi, with
+value_fraction the raw min area and "value_scale": "1/pi".
 
 All arithmetic is performed with exact rationals (fractions.Fraction).
 The only floating/decimal conversion happens at the very end, purely for
@@ -18,7 +20,9 @@ import itertools
 from fractions import Fraction
 from decimal import Decimal, Context, ROUND_HALF_EVEN
 
-VARIANTS = ("square", "triangle", "convex")
+VARIANTS = ("square", "triangle", "convex", "circle")
+PI = Fraction("3.1415926535897932384626433832795028841971693993751058209749445923"
+              "078164062862089986280348253421170679")
 
 ZERO = Fraction(0)
 ONE = Fraction(1)
@@ -129,6 +133,10 @@ def check_feasibility(variant, points):
                 )
     elif variant == "convex":
         pass  # Points may be anywhere; the domain is their own hull.
+    elif variant == "circle":
+        for i, (x, y) in enumerate(points):
+            if x * x + y * y > ONE:
+                violations.append("point %d: x^2 + y^2 > 1" % i)
     return (len(violations) == 0, violations)
 
 
@@ -186,8 +194,12 @@ def main(argv):
 
     # Normalize by the containing region's exact area.
     hull_vertex_count = None
+    scale = None
     if variant == "square":
         value = min_area  # region area is exactly 1
+    elif variant == "circle":
+        value = min_area  # raw; the normalized value is min_area / pi
+        scale = "1/pi"
     elif variant == "triangle":
         value = 2 * min_area  # region area is exactly 1/2
     else:  # convex
@@ -204,7 +216,7 @@ def main(argv):
     result = {
         "n": n,
         "triples_checked": triples_checked,
-        "value": fraction_to_30sig(value),
+        "value": fraction_to_30sig(value / PI if scale else value),
         "value_fraction": "%d/%d" % (value.numerator, value.denominator),
         "min_triple": list(min_triple),
         "num_min_ties": num_min_ties,
@@ -212,6 +224,8 @@ def main(argv):
         "violations": violations,
         "hull_vertex_count": hull_vertex_count,
     }
+    if scale:
+        result["value_scale"] = scale
     print(json.dumps(result))
     return 0
 

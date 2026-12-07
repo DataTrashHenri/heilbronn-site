@@ -3,6 +3,9 @@
 // so scaling by 10^K (K = max decimal places) turns everything into BigInt
 // integer arithmetic: cross products, hull, shoelace and the tie test are
 // exact. The only rounding is the final 30-significant-digit display.
+// Circle: the unit-radius disk x² + y² ≤ 1, checked exactly; the exact
+// fraction is the raw minimal area and the value is that / π (π from a
+// 100-digit constant, used only for the displayed decimal).
 "use strict";
 
 const TIE_NUM = 1000000001n, TIE_DEN = 1000000000n; // 1 + 1e-9, exact
@@ -119,6 +122,8 @@ function sigDigits(num, den, sig) {
 // Equilateral frame apex height √3/2 to 30 decimals (rational stand-in; the
 // induced relative error ~1e-30 is far below any displayed digit).
 const EQ_S = "0.866025403784438646763723170753";
+// π × 10^100, truncated: relative error < 1e-100.
+const PI_E100 = 31415926535897932384626433832795028841971693993751058209749445923078164062862089986280348253421170679n;
 
 function verify(variantSel, rawPts) {
   const isEq = variantSel === "triangle-eq";
@@ -140,6 +145,12 @@ function verify(variantSel, rawPts) {
     pts.forEach(([x, y], i) => {
       if (x < 0n || x > U) { violations.push(`point ${i}: x outside [0, 1]`); overshoot(x < 0n ? -x : x - U, U); }
       if (y < 0n || y > U) { violations.push(`point ${i}: y outside [0, 1]`); overshoot(y < 0n ? -y : y - U, U); }
+    });
+  } else if (variant === "circle") {
+    const U2 = U * U;
+    pts.forEach(([x, y], i) => {
+      const r2 = x * x + y * y;
+      if (r2 > U2) { violations.push(`point ${i}: outside the unit disk (x² + y² > 1)`); overshoot(r2 - U2, U2); }
     });
   } else if (variant === "triangle") {
     let V;
@@ -179,9 +190,13 @@ function verify(variantSel, rawPts) {
   for (const c of crosses) if (c * TIE_DEN <= minC * TIE_NUM) ties++;
 
   // Normalize. minC = 2 * area * 10^2K.
-  let value, hullCount = null;
+  let value, hullCount = null, valueScale = null;
   const U2 = U * U;
-  if (variant === "square") {
+  if (variant === "circle") {
+    const raw = finish(minC, 2n * U2);
+    value = { fraction: raw.fraction, decimal: sigDigits(minC * 10n ** 100n, 2n * U2 * PI_E100, 30) };
+    valueScale = "1/pi";
+  } else if (variant === "square") {
     value = finish(minC, 2n * U2);
   } else if (variant === "triangle") {
     if (isEq) {
@@ -198,7 +213,7 @@ function verify(variantSel, rawPts) {
     value = h2 === 0n ? { fraction: "0/1", decimal: "0" } : finish(minC, h2);
   }
 
-  return {
+  const res = {
     n,
     triples_checked: count,
     value: value.decimal,
@@ -210,6 +225,8 @@ function verify(variantSel, rawPts) {
     violation_magnitude: feasible ? null : maxViolation,
     hull_vertex_count: hullCount,
   };
+  if (valueScale) res.value_scale = valueScale;
+  return res;
 }
 
 // ---------------------------------------------------------------------------
