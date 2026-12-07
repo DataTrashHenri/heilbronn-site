@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 11286224311807297450, trial 435, insert from campaign n=97 ticket initial",
-  "credit": "Henri Roeck, November 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+  "ref": "Heilbronn-Qwen-Lab size-rotation search, night of 2026-12-06 (run r2-n98, seed 93098, Intel Arc B580 dense screen)",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by GPU dense-screen search with tunneling from elite reverse 63,74,97. Beats the current record by 0.0229%."
 }
