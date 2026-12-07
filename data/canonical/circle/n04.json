@@ -32,13 +32,20 @@
   "exact_decimal": "0.318309886183790671537767526745028724068919291",
   "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mn>1</mn></mrow><mrow><mi>π</mi></mrow></mfrac></math>"
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": null,
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "November 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "hendren-2026-disk8",
+  "title": "E. Hendren, Eight points in a disk: the Heilbronn value ½ sin(π/7), Zenodo (November 2026)",
+  "url": "https://doi.org/10.5281/zenodo.24616992"
+ },
  "coordinates_source": {
   "kind": "exact-construction",
   "ref": "data/sources/exact/constructions.py",
@@ -54,12 +61,13 @@
   "reported": null
  },
  "notes": [
-  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+  "The inscribed square. Proved optimal as Lemma 3 of Hendren's eight-point paper, with equality only for the inscribed square; Friedman listed the value without proof."
  ],
  "changelog": [],
  "references": [
   "friedman-circles",
-  "mathworld-heilbronn"
+  "mathworld-heilbronn",
+  "hendren-2026-disk8"
  ],
  "verify": {
   "n": 4,

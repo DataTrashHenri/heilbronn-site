@@ -109,6 +109,7 @@ code {
 @media (max-width: 660px) {
   .entry { grid-template-columns: 2.2rem 1fr; }
   .entry-text { grid-column: 1 / -1; }
+  .entry-fig { max-width: 15rem; }
 }
 
 /* Badges */

@@ -50,7 +50,10 @@
  },
  "status": "proven",
  "credit": {
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "July 2006"
+  },
   "proved": {
    "name": "Ethan Hendren",
    "date": "November 2026"
@@ -77,7 +80,7 @@
   "reported": null
  },
  "notes": [
-  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+  "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
  ],
  "changelog": [],
  "references": [

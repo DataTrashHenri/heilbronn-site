@@ -395,7 +395,7 @@
    "exact_sympy": "3*sqrt(3)/(4*pi)"
   },
   "notes": [
-   "The largest triangle inscribed in a circle is equilateral."
+   "The largest triangle inscribed in a circle is equilateral (classical; Fejes Tóth's maximal inscribed polygons)."
   ]
  },
  "circle/4": {
@@ -406,8 +406,8 @@
  },
  "circle/5": {
   "value": {
-   "exact_display": "√(5(5 − √5)/2) / (4π)",
-   "exact_sympy": "sqrt(5*(5 - sqrt(5))/2)/(4*pi)"
+   "exact_display": "√(50 − 10√5) / (8π)",
+   "exact_sympy": "sqrt(50 - 10*sqrt(5))/(8*pi)"
   }
  },
  "circle/6": {
@@ -446,12 +446,12 @@
  },
  "circle/11": {
   "notes": [
-   "Improves the 2007 value 0.0349419… (Erich Friedman's Packing Center page for circles, as preserved on MathWorld) by 3.8%."
+   "Improves David Cantrell's value 0.0349419… (2006–2007) by 3.8%."
   ]
  },
  "circle/13": {
   "notes": [
-   "Improves the 2007 value 0.0272659… (Erich Friedman's Packing Center page for circles, as preserved on MathWorld) by 0.04%."
+   "Improves David Cantrell's value 0.0272659… (2006–2007) by 0.04%."
   ]
  }
 }

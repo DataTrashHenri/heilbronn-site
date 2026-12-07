@@ -26,10 +26,12 @@ STYLE = (
     ".axis{stroke:#a9a49b;stroke-width:1.2}"
     ".series{fill:none;stroke-width:2}"
     ".lbl{font-weight:600}"
+    # Halo in the page background so a label stays legible over lines.
+    ".halo{paint-order:stroke;stroke:#fdfcfa;stroke-width:4px;stroke-linejoin:round}"
     + "".join(f".s-{k}{{stroke:{l}}} .m-{k}{{fill:{l}}} .t-{k}{{fill:{l}}}"
               for k, (l, d) in SERIES.items()) +
     "@media(prefers-color-scheme:dark){"
-    "text{fill:#97959e}.title{fill:#e8e6e1}"
+    "text{fill:#97959e}.title{fill:#e8e6e1}.halo{stroke:#16161a}"
     ".grid{stroke:#2c2c33}.axis{stroke:#4b4b54}"
     + "".join(f".s-{k}{{stroke:{d}}} .m-{k}{{fill:{d}}} .t-{k}{{fill:{d}}}"
               for k, (l, d) in SERIES.items()) +
@@ -84,6 +86,12 @@ def chart(series, *, title, ylabel, logy=False, yticks, ytick_fmt=str,
                 f'<circle class="m-{name}" cx="{_fmt(X(n))}" cy="{_fmt(Y(v))}" '
                 f'r="{r}"><title>{name}, n={n}: {tip}</title></circle>')
         ln, lv, *_ = pts[-1]
+        if ln < x1:
+            # A series that stops mid-chart (circle): label just below its
+            # last point instead of in the right-hand label column.
+            parts.append(f'<text class="lbl halo t-{name}" x="{_fmt(X(ln))}" '
+                         f'y="{_fmt(Y(lv) + 18)}" text-anchor="middle">{name}</text>')
+            continue
         labels.append([name, X(ln) + 10, Y(lv) + 4])
     # De-collide end labels: nudge apart until 15px separation.
     labels.sort(key=lambda l: l[2])

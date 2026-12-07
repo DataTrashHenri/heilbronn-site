@@ -328,23 +328,28 @@
   ],
   "circle/3": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "hendren-2026-disk8"
   ],
   "circle/4": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "hendren-2026-disk8"
   ],
   "circle/5": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "hendren-2026-disk8"
   ],
   "circle/6": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "hendren-2026-disk8"
   ],
   "circle/7": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "hendren-2026-disk8"
   ],
   "circle/8": [
    "friedman-circles",
@@ -402,7 +407,8 @@
   "triangle/10": "hendren-2026-triangle10",
   "circle/8": "hendren-2026-disk8",
   "circle/9": "hendren-2026-disk9",
-  "circle/10": "hendren-2026-disk10"
+  "circle/10": "hendren-2026-disk10",
+  "circle/4": "hendren-2026-disk8"
  },
  "numerical": {
   "square/9": "sudermann-merx-2026-square",

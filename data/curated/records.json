@@ -1324,11 +1324,14 @@
   "lower_bound": false,
   "exact_text": null,
   "found": null,
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "November 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "The inscribed square. Proved optimal as Lemma 3 of Hendren's eight-point paper, with equality only for the inscribed square; Friedman listed the value without proof."
   ]
  },
  "circle/5": {
@@ -1340,7 +1343,7 @@
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "The inscribed regular pentagon, listed by Friedman without proof. Optimal as a direct corollary of Gronchi and Longinetti's ear bound (2008) and the maximal-area inscribed pentagon, as noted by Hendren (2026); no published statement with proof is known."
   ]
  },
  "circle/6": {
@@ -1352,7 +1355,7 @@
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "The inscribed regular hexagon, listed by Friedman without proof. Hendren (2026) derives optimality from Dress, Yang and Zeng's six-point bound (1995, as quoted by Yang and Zeng) and the maximal-area hexagon; no published statement with proof is known."
   ]
  },
  "circle/7": {
@@ -1364,14 +1367,17 @@
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "The inscribed regular heptagon, listed by Friedman without proof. Optimal as a corollary of Gronchi and Longinetti (2008, Thm. 4.1), Yang and Zeng's bound 1/9 (1995) and the maximal inscribed polygon, as noted by Hendren (2026), who makes no first-proof claim."
   ]
  },
  "circle/8": {
   "decimal": "0.069055",
   "lower_bound": true,
   "exact_text": null,
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "July 2006"
+  },
   "proved": {
    "name": "Ethan Hendren",
    "date": "November 2026"
@@ -1379,14 +1385,17 @@
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
   ]
  },
  "circle/9": {
   "decimal": "0.05531071895608711",
   "lower_bound": true,
   "exact_text": null,
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "July 2006"
+  },
   "proved": {
    "name": "Ethan Hendren",
    "date": "November 2026"
@@ -1394,8 +1403,8 @@
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved.",
-   "The 2007 value, 0.0553107189…, sits slightly below the proven optimum 0.0553107202… (Hendren, 2026): the configuration is unique up to rotation and reflection."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026).",
+   "The value recorded by Friedman, 0.0553107189…, sits slightly below the proven optimum 0.0553107202… (Hendren, 2026): Cantrell's configuration, polished. The optimum is unique up to rotation and reflection."
   ]
  },
  "circle/10": {
@@ -1404,7 +1413,7 @@
   "exact_text": null,
   "found": {
    "name": "David Cantrell",
-   "date": "2007"
+   "date": "2006–2007"
   },
   "proved": {
    "name": "Ethan Hendren",
@@ -1413,79 +1422,97 @@
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007), as preserved on MathWorld; the configuration is David Cantrell's (Hendren, 2026)."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
   ]
  },
  "circle/11": {
   "decimal": "0.03494193340280051",
   "lower_bound": true,
   "exact_text": null,
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "2006–2007"
+  },
   "proved": null,
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
   ]
  },
  "circle/12": {
   "decimal": "0.03339560352492413",
   "lower_bound": true,
   "exact_text": null,
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "2006–2007"
+  },
   "proved": null,
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
   ]
  },
  "circle/13": {
   "decimal": "0.02726586326658908",
   "lower_bound": true,
   "exact_text": null,
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "2006–2007"
+  },
   "proved": null,
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
   ]
  },
  "circle/14": {
   "decimal": "0.02414611295141071",
   "lower_bound": true,
   "exact_text": null,
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "2006–2007"
+  },
   "proved": null,
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
   ]
  },
  "circle/15": {
   "decimal": "0.02229427231706078",
   "lower_bound": true,
   "exact_text": null,
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "2006–2007"
+  },
   "proved": null,
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
   ]
  },
  "circle/16": {
   "decimal": "0.021051",
   "lower_bound": true,
   "exact_text": null,
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "2006–2007"
+  },
   "proved": null,
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
   ]
  }
 }
