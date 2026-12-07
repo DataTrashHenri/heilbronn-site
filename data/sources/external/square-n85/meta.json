@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 8955997963895995209, trial 14958, polish from softmin-opencl parent=6ef3c70ff897bd6118106fcbc110c05127147ea31548e196ae141c0b498d5b06 batch=1212 lane=62 size=64 steps=8 version=3 move=reflect-or-perturb phase=post-polish",
+  "ref": "Ryzen numerical search, seed 8955997963895995209, trial 23389, global from elite",
   "credit": "Henri Roeck, December 2026",
   "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
