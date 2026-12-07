@@ -81,7 +81,9 @@ META = {
             "minimal triangle area divided by π. Feasibility is checked exactly; π enters only the "
             "displayed decimal. Literature that works in the unit-radius disk without normalizing "
             "reports values π times larger. The values for n ≤ 16 were collected on Erich Friedman's "
-            "Packing Center (2007), with many entries by David Cantrell. n = 3 is classical; the "
+            "Packing Center (2007), with many entries by David Cantrell; n = 11 and 13 have since "
+            "been improved, and the entries for n = 17 to 26 are first entries from this site's "
+            "search (December 2026), lightly optimized. n = 3 is classical; the "
             "proofs for n = 8, 9 and 10 (Hendren, 2026) are AI-assisted computer searches whose "
             "certificates have so far been replayed only by their author.</p>"),
     },
@@ -596,7 +598,9 @@ exact value for square n = 24.</li>
 <li>Published exact constructions from the proofs (see the bibliography).</li>
 <li>The circle values for n ≤ 16 come from Erich Friedman's Packing Center
 page for circles (2007, with many entries by David Cantrell), as preserved on
-MathWorld; the coordinates here are this site's re-derivations at those values.
+MathWorld; the coordinates here are this site's re-derivations at those values,
+except n = 11 and 13, which this site's search improved. The first entries for
+n = 17 to 26 come from the same search (December 2026).
 Ethan Hendren's AI-assisted proofs cover the disk at n = 8, 9 and 10.</li>
 <li>Local reconstruction: for configurations whose coordinates were never
 published (mostly David Cantrell's), we re-derive them by numerical

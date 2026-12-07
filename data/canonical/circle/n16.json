@@ -3,14 +3,79 @@
  "variant": "circle",
  "n": 16,
  "frame": "unit-disk",
- "points": null,
+ "points": [
+  [
+   "0.99993505918243871677",
+   "0.01139637739866354414"
+  ],
+  [
+   "0.37134172235421308849",
+   "0.09707449774498329297"
+  ],
+  [
+   "-0.99993505918243871575",
+   "-0.01139637739866362699"
+  ],
+  [
+   "-0.8775871647463848208",
+   "-0.47941711303665582206"
+  ],
+  [
+   "0.0970744977449832791",
+   "-0.37134172235421308849"
+  ],
+  [
+   "0.4979716409329096316",
+   "0.85047709982382646565"
+  ],
+  [
+   "0.47941711303665579535",
+   "-0.87758716474638476245"
+  ],
+  [
+   "-0.01139637739866353546",
+   "0.99993505918243871677"
+  ],
+  [
+   "0.87758716474638479446",
+   "0.47941711303665586317"
+  ],
+  [
+   "-0.37134172235421297747",
+   "-0.09707449774498330685"
+  ],
+  [
+   "0.85047709982382657667",
+   "-0.4979716409329096316"
+  ],
+  [
+   "0.01139637739866375362",
+   "-0.99993505918243871575"
+  ],
+  [
+   "-0.49797164093290957609",
+   "-0.85047709982382635462"
+  ],
+  [
+   "-0.47941711303665572815",
+   "0.87758716474638486158"
+  ],
+  [
+   "-0.09707449774498325134",
+   "0.37134172235421308849"
+  ],
+  [
+   "-0.85047709982382635462",
+   "0.49797164093290968711"
+  ]
+ ],
  "value": {
-  "decimal": null,
-  "fraction": null,
+  "decimal": "0.0210513493006109478471493638018",
+  "fraction": "264539057243807942583944968341469236029/4000000000000000000000000000000000000000",
+  "scale": "1/pi",
   "exact_text": null,
   "exact_sympy": null,
   "minimal_polynomial": "976*x**5 + 3776*x**4 + 476*x**3 + 452*x**2 + 103*x - 9",
-  "reported": "0.021051",
   "exact_poly": {
    "poly": "976*x**5 + 3776*x**4 + 476*x**3 + 452*x**2 + 103*x - 9",
    "near": 0.0661347643,
@@ -27,10 +92,18 @@
   "trivial": false
  },
  "proof": null,
- "coordinates_source": null,
- "coordinates_reconstructed": false,
+ "coordinates_source": {
+  "kind": "reconstructed",
+  "ref": "heilbronn-site search/attack.py (circle variant)",
+  "note": "re-derived by basin hopping with trust-region SLP polish at the published value; the published coordinates were not preserved",
+  "basis": "value"
+ },
+ "coordinates_reconstructed": true,
  "symmetry": {
-  "label": null,
+  "group": "D4",
+  "order": 8,
+  "approx": false,
+  "label": "4-fold dihedral symmetry",
   "reported": null
  },
  "notes": [
@@ -41,5 +114,20 @@
   "friedman-circles",
   "mathworld-heilbronn"
  ],
- "verify": null
+ "verify": {
+  "n": 16,
+  "triples_checked": 560,
+  "value": "0.0210513493006109478471493638018",
+  "value_fraction": "264539057243807942583944968341469236029/4000000000000000000000000000000000000000",
+  "min_triple": [
+   6,
+   10,
+   11
+  ],
+  "num_min_ties": 28,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
 }
