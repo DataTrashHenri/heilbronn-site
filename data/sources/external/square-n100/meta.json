@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, November 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, November 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
+ "ref": "Heilbronn-Qwen-Lab n=100 attack, 2026-12-07 (run b-jit, seed 94101, 16 workers, CPU local-move search from a jittered start of the previous record)",
+ "credit": "Henri Roeck, December 2026",
+ "note": "Found by jittered-start local/elite search: the previous record was perturbed with per-point Gaussian noise, then run through the lab solver; the winner is a local move from elite (trial 7134). Beats the previous record by 0.1968%. Independently confirmed by a second 14,368-trial run from this configuration (run c-win) which did not improve further."
 }
