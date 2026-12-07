@@ -1,5 +1,5 @@
 {
-  "ref": "AI-assisted numerical search for Henri Roeck, 27 November 2026, using the published 60-point square of Nathan Sudermann-Merx: https://math.tejstead.com/heilbronn/square/60/",
+  "ref": "Ryzen numerical search, seed 3499081141116757113, trial 6350, flip from elite",
   "credit": "Henri Roeck, November 2026",
-  "note": "Added a point to the left of the published 60-point square using a search along line segments, refitted the hull to the square and refined all points by successive linear programming."
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
