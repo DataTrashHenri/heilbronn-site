@@ -1,0 +1,92 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 7,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "0.000000000000000000000000000000",
+   "1.000000000000000000000000000000"
+  ],
+  [
+   "-0.781831482468029808708444526674",
+   "0.623489801858733530525004884004"
+  ],
+  [
+   "-0.974927912181823607018131682993",
+   "-0.222520933956314404288902564496"
+  ],
+  [
+   "-0.433883739117558120475768332848",
+   "-0.900968867902419126236102319507"
+  ],
+  [
+   "0.433883739117558120475768332848",
+   "-0.900968867902419126236102319507"
+  ],
+  [
+   "0.974927912181823607018131682993",
+   "-0.222520933956314404288902564496"
+  ],
+  [
+   "0.781831482468029808708444526674",
+   "0.623489801858733530525004884004"
+  ]
+ ],
+ "value": {
+  "decimal": "0.0937000938173044305953236503850",
+  "fraction": "588735052754236010398757370352615151126084594278839115597009/2000000000000000000000000000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": "2*sin(pi/7)**2*sin(2*pi/7)/pi",
+  "minimal_polynomial": null,
+  "exact_display": "2 sin²(π/7) sin(2π/7) / π",
+  "exact_decimal": "0.0937000938173044305953236503852001419912549347",
+  "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mrow><mrow><mn>2</mn><mrow><msup><mi>sin</mi><mn>2</mn></msup><mo>&#x2061;</mo><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>7</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow></mrow><mrow><mi>sin</mi><mo>&#x2061;</mo><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mrow><mn>2</mn><mi>π</mi></mrow></mrow><mrow><mn>7</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow></mrow></mrow><mrow><mi>π</mi></mrow></mfrac></math>"
+ },
+ "status": "record",
+ "credit": {
+  "found": null,
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": {
+  "kind": "exact-construction",
+  "ref": "data/sources/exact/constructions.py",
+  "note": "inscribed regular heptagon",
+  "basis": null
+ },
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "group": "D7",
+  "order": 14,
+  "approx": false,
+  "label": "7-fold dihedral symmetry",
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn"
+ ],
+ "verify": {
+  "n": 7,
+  "triples_checked": 35,
+  "value": "0.0937000938173044305953236503850",
+  "value_fraction": "588735052754236010398757370352615151126084594278839115597009/2000000000000000000000000000000000000000000000000000000000000",
+  "min_triple": [
+   1,
+   2,
+   3
+  ],
+  "num_min_ties": 7,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

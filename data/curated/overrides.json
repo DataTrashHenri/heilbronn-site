@@ -388,5 +388,65 @@
     "note": "solved here from the 3-parameter symmetry-reduced tie system (16 tied minimal triangles), whose solutions form a curve, together with stationarity of the value along that curve; minimal polynomial found by lattice reduction on 825 digits and verified against a 1500-digit solution"
    }
   }
+ },
+ "circle/3": {
+  "value": {
+   "exact_display": "3√3 / (4π)",
+   "exact_sympy": "3*sqrt(3)/(4*pi)"
+  },
+  "notes": [
+   "The largest triangle inscribed in a circle is equilateral."
+  ]
+ },
+ "circle/4": {
+  "value": {
+   "exact_display": "1/π",
+   "exact_sympy": "1/pi"
+  }
+ },
+ "circle/5": {
+  "value": {
+   "exact_display": "√(5(5 − √5)/2) / (4π)",
+   "exact_sympy": "sqrt(5*(5 - sqrt(5))/2)/(4*pi)"
+  }
+ },
+ "circle/6": {
+  "value": {
+   "exact_display": "√3 / (4π)",
+   "exact_sympy": "sqrt(3)/(4*pi)"
+  }
+ },
+ "circle/7": {
+  "value": {
+   "exact_display": "2 sin²(π/7) sin(2π/7) / π",
+   "exact_sympy": "2*sin(pi/7)**2*sin(2*pi/7)/pi"
+  }
+ },
+ "circle/8": {
+  "value": {
+   "exact_display": "sin(π/7) / (2π)",
+   "exact_sympy": "sin(pi/7)/(2*pi)"
+  }
+ },
+ "circle/10": {
+  "value": {
+   "exact_display": "2 sin²(π/9) sin(2π/9) / π",
+   "exact_sympy": "2*sin(pi/9)**2*sin(2*pi/9)/pi"
+  }
+ },
+ "circle/16": {
+  "value": {
+   "exact_poly": {
+    "poly": "976*x**5 + 3776*x**4 + 476*x**3 + 452*x**2 + 103*x - 9",
+    "near": 0.0661347643,
+    "which": "unique positive",
+    "note": "as listed on MathWorld from Friedman's circle page"
+   }
+  }
+ },
+ "circle/11": {
+  "notes": [
+   "Improves the 2007 value 0.0349419… (Erich Friedman's Packing Center page for circles, as preserved on MathWorld) by 3.8%."
+  ]
  }
 }

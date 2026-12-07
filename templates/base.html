@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}The Heilbronn Problem{% endblock %}</title>
-<meta name="description" content="{% block description %}The Heilbronn problem for squares, triangles and convex regions: best known configurations with exact coordinates, proofs, and an interactive viewer.{% endblock %}">
+<meta name="description" content="{% block description %}The Heilbronn problem for squares, triangles, convex regions and circles: best known configurations with exact coordinates, proofs, and an interactive viewer.{% endblock %}">
 {% if page_path %}
 <link rel="canonical" href="{{ site_origin }}{{ page_path }}">
 <meta property="og:type" content="website">
@@ -31,6 +31,7 @@
     <a href="{{ base }}/square/"{% if section == 'square' %} aria-current="page"{% endif %}>Square</a>
     <a href="{{ base }}/triangle/"{% if section == 'triangle' %} aria-current="page"{% endif %}>Triangle</a>
     <a href="{{ base }}/convex/"{% if section == 'convex' %} aria-current="page"{% endif %}>Convex</a>
+    <a href="{{ base }}/circle/"{% if section == 'circle' %} aria-current="page"{% endif %}>Circle</a>
     <a href="{{ base }}/trends/"{% if section == 'trends' %} aria-current="page"{% endif %}>Trends</a>
     <a href="{{ base }}/leaderboard/"{% if section == 'leaderboard' %} aria-current="page"{% endif %}>Leaderboard</a>
     <a href="{{ base }}/verifier/"{% if section == 'verifier' %} aria-current="page"{% endif %}>Verifier</a>

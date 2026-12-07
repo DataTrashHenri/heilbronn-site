@@ -1,0 +1,108 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 11,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "-0.85221013256664434325",
+   "-0.52319966547269739934"
+  ],
+  [
+   "0.93078907870948757175",
+   "0.36555668637728844228"
+  ],
+  [
+   "0.5442935634772266556",
+   "-0.83889481864966970704"
+  ],
+  [
+   "-0.3321123721247761218",
+   "0.94323982755270369732"
+  ],
+  [
+   "-0.15106422788091174341",
+   "-0.988523949661688249"
+  ],
+  [
+   "0.32216463579863528861",
+   "0.94668365753335611088"
+  ],
+  [
+   "-0.09841151861166491654",
+   "-0.2916726295299337246"
+  ],
+  [
+   "-0.99328461695072189918",
+   "0.11569645512744808346"
+  ],
+  [
+   "-0.39837039351364528227",
+   "0.31828113924675605073"
+  ],
+  [
+   "0.93835336756233851142",
+   "-0.34567753410428457218"
+  ],
+  [
+   "0.26275241843361490934",
+   "0.16037118325823765396"
+  ]
+ ],
+ "value": {
+  "decimal": "0.0362676291914969890013855012158",
+  "fraction": "2278762348622513463811796146469565520389/20000000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": null,
+  "minimal_polynomial": null
+ },
+ "status": "record",
+ "credit": {
+  "found": {
+   "name": "Tej Stead",
+   "date": "December 2026"
+  },
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": {
+  "kind": "external",
+  "ref": "this site's search campaign, December 2026: search/attack.py circle (basin hopping with trust-region SLP polish)",
+  "note": "Found by this site's search when the circle table was added; improves the 2007 value 0.0349419… by 3.8%. Coordinates are the SLP-polished double-precision optimum, truncated toward zero.",
+  "basis": null
+ },
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "group": "D1",
+  "order": 2,
+  "approx": false,
+  "label": "Mirror symmetric",
+  "reported": null
+ },
+ "notes": [
+  "Improves the 2007 value 0.0349419… (Erich Friedman's Packing Center page for circles, as preserved on MathWorld) by 3.8%."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn"
+ ],
+ "verify": {
+  "n": 11,
+  "triples_checked": 165,
+  "value": "0.0362676291914969890013855012158",
+  "value_fraction": "2278762348622513463811796146469565520389/20000000000000000000000000000000000000000",
+  "min_triple": [
+   5,
+   7,
+   8
+  ],
+  "num_min_ties": 14,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

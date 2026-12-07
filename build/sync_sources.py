@@ -31,8 +31,8 @@ OUT_EXT = ROOT / "data" / "sources" / "external"
 OUT_SPIRAL = ROOT / "data" / "sources" / "spiralulam"
 OUT_AE = ROOT / "data" / "sources" / "alphaevolve"
 
-CLAIM_DIR_RE = re.compile(r"^\d+-(?:record|exact|extension)-(square|triangle|convex)-n(\d+)$")
-BATCH_DIR_RE = re.compile(r"^(square|triangle|convex)-n(\d+)$")
+CLAIM_DIR_RE = re.compile(r"^\d+-(?:record|exact|extension)-(square|triangle|convex|circle)-n(\d+)$")
+BATCH_DIR_RE = re.compile(r"^(square|triangle|convex|circle)-n(\d+)$")
 
 
 def iter_claims(repo):

@@ -9,15 +9,18 @@ pretty output is provably the same number.
 
 Grammar (whitespace-insensitive):
     expr    := term (("+" | "−" | "-") term)*
-    term    := atom (("/" atom) | atom-juxtaposition)*   # 2√2, 9√65
-    atom    := number | radical | group
+    term    := power (("/" power) | power-juxtaposition)*   # 2√2, 9√65, 4π
+    power   := atom ("²" | "³")?
+    atom    := number | "π" | radical | sine | group
     radical := ("√" | "∛") atom
+    sine    := "sin" ("²" | "³")? group                   # sin²(π/9)
     group   := "(" expr ")" | "[" expr "]"
 
 Division renders as a stacked <mfrac>; parentheses that directly wrap a
 radicand or a fraction's operand are absorbed (the vinculum replaces them).
 """
 
+import math
 import re
 
 
@@ -30,7 +33,7 @@ class Node:
 
 class Parser:
     def __init__(self, s):
-        self.toks = re.findall(r"\d+\.?\d*|[√∛()\[\]+/]|[−-]", s.replace(" ", ""))
+        self.toks = re.findall(r"\d+\.?\d*|sin|[√∛()\[\]+/π²³]|[−-]", s.replace(" ", ""))
         self.i = 0
 
     def peek(self):
@@ -57,18 +60,25 @@ class Parser:
         return Node("sum", *[t for t in terms], value=None)
 
     def term(self):
-        left = self.atom()
+        left = self.power()
         while True:
             t = self.peek()
             if t == "/":
                 self.eat()
-                right = self.atom()
+                right = self.power()
                 left = Node("frac", left, right)
-            elif t in ("√", "∛") or (t is not None and re.match(r"\d", t)) or t in ("(", "["):
-                # juxtaposition = multiplication (2√2)
-                left = Node("mul", left, self.atom())
+            elif (t in ("√", "∛", "π", "sin", "(", "[")
+                  or (t is not None and re.match(r"\d", t))):
+                # juxtaposition = multiplication (2√2, 4π, 2 sin(π/7))
+                left = Node("mul", left, self.power())
             else:
                 return left
+
+    def power(self):
+        a = self.atom()
+        if self.peek() in ("²", "³"):
+            a = Node("pow", a, value=2 if self.eat() == "²" else 3)
+        return a
 
     def atom(self):
         t = self.peek()
@@ -87,6 +97,17 @@ class Parser:
         if re.match(r"\d", t):
             self.eat()
             return Node("num", value=t)
+        if t == "π":
+            self.eat()
+            return Node("pi")
+        if t == "sin":
+            self.eat()
+            k = 1
+            if self.peek() in ("²", "³"):
+                k = 2 if self.eat() == "²" else 3
+            if self.peek() != "(":
+                raise ValueError("sin needs a parenthesized argument")
+            return Node("sin", self.atom(), value=k)
         raise ValueError(f"unexpected token {t!r}")
 
 
@@ -112,6 +133,12 @@ def evaluate(n):
         return evaluate(n.kids[0]) ** 0.5
     if n.kind == "root3":
         return evaluate(n.kids[0]) ** (1 / 3)
+    if n.kind == "pi":
+        return math.pi
+    if n.kind == "pow":
+        return evaluate(n.kids[0]) ** n.value
+    if n.kind == "sin":
+        return math.sin(evaluate(n.kids[0])) ** n.value
     raise ValueError(n.kind)
 
 
@@ -138,6 +165,14 @@ def to_mml(n, drop_parens=False):
         return f"<mrow>{to_mml(n.kids[0])}{to_mml(n.kids[1])}</mrow>"
     if n.kind == "sqrt":
         return f"<msqrt>{to_mml(strip_group(n.kids[0]), drop_parens=True)}</msqrt>"
+    if n.kind == "pi":
+        return "<mi>π</mi>"
+    if n.kind == "pow":
+        return f"<msup>{to_mml(n.kids[0])}<mn>{n.value}</mn></msup>"
+    if n.kind == "sin":
+        head = ('<mi>sin</mi>' if n.value == 1 else
+                f'<msup><mi>sin</mi><mn>{n.value}</mn></msup>')
+        return f"<mrow>{head}<mo>&#x2061;</mo>{to_mml(n.kids[0])}</mrow>"
     if n.kind == "root3":
         return (f"<mroot><mrow>{to_mml(strip_group(n.kids[0]), drop_parens=True)}</mrow>"
                 f"<mn>3</mn></mroot>")

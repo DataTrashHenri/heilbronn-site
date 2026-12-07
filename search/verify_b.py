@@ -4,7 +4,10 @@
 Usage:
     python3 verify.py VARIANT FILE
 
-VARIANT is one of: square, triangle, convex.
+VARIANT is one of: square, triangle, convex, circle.
+Circle: unit-radius disk x^2 + y^2 <= 1; value = min area / pi, with
+value_fraction the raw min area and "value_scale": "1/pi". pi is computed
+here from Machin's formula, independently of verify_a's constant.
 
 All geometry is done in exact arbitrary-precision integer arithmetic:
 coordinates are parsed as integer numerators over 10^D, where D is the
@@ -141,8 +144,29 @@ def check_feasibility(variant, pts, tokens, scale):
                 violations.append(where + ": y < 0")
             if x + y > scale:
                 violations.append(where + ": x + y > 1")
+        elif variant == "circle":
+            if x * x + y * y > scale * scale:
+                violations.append(where + ": x^2 + y^2 > 1")
         # convex: no domain constraints
     return violations
+
+
+def machin_pi(prec):
+    """pi = 16 arctan(1/5) - 4 arctan(1/239), as a Decimal at prec digits."""
+    with localcontext() as ctx:
+        ctx.prec = prec + 10
+
+        def arctan_inv(x):
+            x = Decimal(x)
+            total = term = 1 / x
+            x2, k, sign = x * x, 1, 1
+            while term != 0:
+                term /= x2
+                k += 2
+                sign = -sign
+                total += sign * term / k
+            return total
+        return +(16 * arctan_inv(5) - 4 * arctan_inv(239))
 
 
 def value_to_30sig(p, q):
@@ -157,13 +181,24 @@ def value_to_30sig(p, q):
         return format(r, 'f')
 
 
+def circle_30sig(p, q):
+    """p / (q pi) to 30 significant digits."""
+    if p == 0:
+        return "0"
+    with localcontext() as ctx:
+        ctx.prec = 60
+        d = Decimal(p) / (Decimal(q) * machin_pi(60))
+        r = d.quantize(Decimal(1).scaleb(d.adjusted() - 29))
+        return format(r, 'f')
+
+
 def main(argv):
     if len(argv) != 3:
         fail("usage: python3 verify.py VARIANT FILE   "
-             "(VARIANT: square | triangle | convex)")
+             "(VARIANT: square | triangle | convex | circle)")
     variant, path = argv[1], argv[2]
-    if variant not in ("square", "triangle", "convex"):
-        fail("unknown variant %r (expected square, triangle or convex)"
+    if variant not in ("square", "triangle", "convex", "circle"):
+        fail("unknown variant %r (expected square, triangle, convex or circle)"
              % variant)
 
     tokens, D = parse_file(path)
@@ -199,8 +234,9 @@ def main(argv):
     # ---- exact value as a fraction of integers ----
     # min_t = 2 * (min triangle area) * 10^(2D)
     hull_vertex_count = None
-    if variant == "square":
-        # value = min area / 1 = min_t / (2 * 10^(2D))
+    if variant in ("square", "circle"):
+        # value = min area / 1 = min_t / (2 * 10^(2D)); for the circle this
+        # is the raw area, divided by pi only for display below
         num, den = min_t, 2 * scale * scale
     elif variant == "triangle":
         # value = 2 * min area = min_t / 10^(2D)
@@ -228,7 +264,8 @@ def main(argv):
     out = {
         "n": n,
         "triples_checked": count,
-        "value": value_to_30sig(num, den),
+        "value": (value_to_30sig(num, den) if variant != "circle"
+                  else circle_30sig(num, den)),
         "value_fraction": "%d/%d" % (num, den),
         "min_triple": list(min_triple),
         "num_min_ties": ties,
@@ -236,6 +273,8 @@ def main(argv):
         "violations": violations,
         "hull_vertex_count": hull_vertex_count,
     }
+    if variant == "circle":
+        out["value_scale"] = "1/pi"
     print(json.dumps(out))
 
 

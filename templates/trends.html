@@ -9,8 +9,9 @@ value on hover.</p>
 
 <figure class="chart">{{ charts["values"] | safe }}
 <figcaption>Best known values fall roughly like n<sup>−2</sup> — the straight-line
-decay on the log scale. The three variants order as convex &gt; triangle ≥
-square for small n and converge as n grows.</figcaption></figure>
+decay on the log scale. The three polygonal variants order as convex &gt; triangle ≥
+square for small n and converge as n grows; the circle, tabulated so far only for
+small n, runs alongside the square.</figcaption></figure>
 
 <figure class="chart">{{ charts["normalized"] | safe }}
 <figcaption>Plotting the normalized product n² · A(n) highlights the gap between
@@ -37,8 +38,9 @@ optimal tie configurations, rather than genuine structural decreases in the math
 
 <h2>State of the frontier</h2>
 <ul>
-<li>Proven optimal: square n ≤ 8, triangle n ≤ 10, convex n ≤ 8. The triangle proofs for n = 8, 9 and 10
-are AI-assisted computer searches whose certificate traces have so far been replayed only by their author.</li>
+<li>Proven optimal: square n ≤ 8, triangle n ≤ 10, convex n ≤ 8, circle n = 3, 8, 9, 10. The triangle
+proofs for n = 8, 9 and 10 and the circle proofs for n = 8, 9 and 10 are AI-assisted computer searches
+whose certificate traces have so far been replayed only by their author.</li>
 <li>Numerically optimal (solver-certified within floating-point tolerances, not proven): square n = 9, 10.</li>
 <li>Everything else is a best known configuration.</li>
 </ul>

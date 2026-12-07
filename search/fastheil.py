@@ -124,6 +124,19 @@ def _pool_lp(X, Tp, sp, sc, r, variant):
         row_lower.append(np.full(e, -_INF))
         row_upper.append(np.array(extra_u))
         nrows += e
+    elif variant == "circle":
+        # |p + dp|^2 <= 1 linearized: 2 p.dp <= 1 - |p|^2 (the step may
+        # leave the disk by O(r^2); project() pulls it back radially)
+        lo = np.full(2 * npts, -r)
+        up = np.full(2 * npts, r)
+        e = npts
+        row_start.append(row_start[-1][-1] + np.arange(2, 2 * e + 1, 2,
+                                                       dtype=np.int32))
+        row_index.append(np.arange(2 * e, dtype=np.int32))
+        row_value.append((2.0 * Xp).ravel())
+        row_lower.append(np.full(e, -_INF))
+        row_upper.append(1.0 - (Xp ** 2).sum(axis=1))
+        nrows += e
     else:  # convex
         lo = np.full(2 * npts, -r)
         up = np.full(2 * npts, r)
@@ -179,6 +192,8 @@ def _norm_value(X, T, s, variant):
         return a / 2.0
     if variant == "triangle":
         return a
+    if variant == "circle":
+        return a / 2.0 / np.pi
     if a <= 0:
         return a
     try:

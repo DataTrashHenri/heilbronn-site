@@ -1,0 +1,115 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 10,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "0.000000000000000000000000000000",
+   "1.000000000000000000000000000000"
+  ],
+  [
+   "-0.642787609686539326322643409907",
+   "0.766044443118978035202392650555"
+  ],
+  [
+   "-0.984807753012208059366743024589",
+   "0.173648177666930348851716626769"
+  ],
+  [
+   "-0.866025403784438646763723170752",
+   "-0.500000000000000000000000000000"
+  ],
+  [
+   "-0.342020143325668733044099614682",
+   "-0.939692620785908384054109277324"
+  ],
+  [
+   "0.342020143325668733044099614682",
+   "-0.939692620785908384054109277324"
+  ],
+  [
+   "0.866025403784438646763723170752",
+   "-0.499999999999999999999999999999"
+  ],
+  [
+   "0.984807753012208059366743024589",
+   "0.173648177666930348851716626769"
+  ],
+  [
+   "0.642787609686539326322643409907",
+   "0.766044443118978035202392650555"
+  ],
+  [
+   "0",
+   "0"
+  ]
+ ],
+ "value": {
+  "decimal": "0.0478686289925579040132114763484",
+  "fraction": "60153493272174118655708759044729107119608954090197182507147/400000000000000000000000000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": "2*sin(pi/9)**2*sin(2*pi/9)/pi",
+  "minimal_polynomial": null,
+  "exact_display": "2 sin²(π/9) sin(2π/9) / π",
+  "exact_decimal": "0.0478686289925579040132114763485819892053974887",
+  "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mrow><mrow><mn>2</mn><mrow><msup><mi>sin</mi><mn>2</mn></msup><mo>&#x2061;</mo><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mi>π</mi></mrow><mrow><mn>9</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow></mrow><mrow><mi>sin</mi><mo>&#x2061;</mo><mrow><mo fence=\"true\">(</mo><mfrac><mrow><mrow><mn>2</mn><mi>π</mi></mrow></mrow><mrow><mn>9</mn></mrow></mfrac><mo fence=\"true\">)</mo></mrow></mrow></mrow></mrow><mrow><mi>π</mi></mrow></mfrac></math>"
+ },
+ "status": "proven",
+ "credit": {
+  "found": {
+   "name": "David Cantrell",
+   "date": "2007"
+  },
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "December 2026"
+  },
+  "trivial": false
+ },
+ "proof": {
+  "id": "hendren-2026-disk10",
+  "title": "E. Hendren, Ten points in a disk: a proof of optimality for Heilbronn's problem, Zenodo (December 2026)",
+  "url": "https://doi.org/10.5281/zenodo.24865651"
+ },
+ "coordinates_source": {
+  "kind": "exact-construction",
+  "ref": "data/sources/exact/constructions.py",
+  "note": "inscribed regular nonagon plus its center; the tenth point may sit anywhere in a small central region",
+  "basis": null
+ },
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "group": "D9",
+  "order": 18,
+  "approx": false,
+  "label": "9-fold dihedral symmetry",
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007), as preserved on MathWorld; the configuration is David Cantrell's (Hendren, 2026)."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn",
+  "hendren-2026-disk10"
+ ],
+ "verify": {
+  "n": 10,
+  "triples_checked": 120,
+  "value": "0.0478686289925579040132114763484",
+  "value_fraction": "60153493272174118655708759044729107119608954090197182507147/400000000000000000000000000000000000000000000000000000000000",
+  "min_triple": [
+   5,
+   6,
+   7
+  ],
+  "num_min_ties": 9,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

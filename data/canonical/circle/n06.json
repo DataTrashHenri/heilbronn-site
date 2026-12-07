@@ -1,0 +1,88 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 6,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "0.000000000000000000000000000000",
+   "1.000000000000000000000000000000"
+  ],
+  [
+   "-0.866025403784438646763723170752",
+   "0.499999999999999999999999999999"
+  ],
+  [
+   "-0.866025403784438646763723170752",
+   "-0.500000000000000000000000000000"
+  ],
+  [
+   "0.000000000000000000000000000000",
+   "-1.000000000000000000000000000000"
+  ],
+  [
+   "0.866025403784438646763723170752",
+   "-0.499999999999999999999999999999"
+  ],
+  [
+   "0.866025403784438646763723170752",
+   "0.499999999999999999999999999999"
+  ]
+ ],
+ "value": {
+  "decimal": "0.137832223855448012377831624578",
+  "fraction": "6765823467065926927841587271486468353065868146144316825457/15625000000000000000000000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": "sqrt(3)/(4*pi)",
+  "minimal_polynomial": null,
+  "exact_display": "√3 / (4π)",
+  "exact_decimal": "0.137832223855448012377831624578242360349346620",
+  "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><msqrt><mn>3</mn></msqrt></mrow><mrow><mrow><mn>4</mn><mi>π</mi></mrow></mrow></mfrac></math>"
+ },
+ "status": "record",
+ "credit": {
+  "found": null,
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": {
+  "kind": "exact-construction",
+  "ref": "data/sources/exact/constructions.py",
+  "note": "inscribed regular hexagon",
+  "basis": null
+ },
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "group": "D6",
+  "order": 12,
+  "approx": false,
+  "label": "6-fold dihedral symmetry",
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn"
+ ],
+ "verify": {
+  "n": 6,
+  "triples_checked": 20,
+  "value": "0.137832223855448012377831624578",
+  "value_fraction": "6765823467065926927841587271486468353065868146144316825457/15625000000000000000000000000000000000000000000000000000000",
+  "min_triple": [
+   0,
+   4,
+   5
+  ],
+  "num_min_ties": 6,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 9,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "-0.89173972301081694656",
+   "-0.45254863429756525654"
+  ],
+  [
+   "-0.37510782143048879664",
+   "0.92698118767409326535"
+  ],
+  [
+   "-0.20381101693875378066",
+   "0.00390558740197866939"
+  ],
+  [
+   "0.95104523846616717541",
+   "-0.30905170180866353701"
+  ],
+  [
+   "0.37639947593007277992",
+   "0.89406619351776950299"
+  ],
+  [
+   "-0.87374722671518025119",
+   "0.4863802872316387324"
+  ],
+  [
+   "0.3418701157267890478",
+   "-0.90783024175489157592"
+  ],
+  [
+   "0.96218726041680436254",
+   "0.27238883217122669461"
+  ],
+  [
+   "-0.41034648162118996938",
+   "-0.91192969302524106354"
+  ]
+ ],
+ "value": {
+  "decimal": "0.0553107202838799900778553359589",
+  "fraction": "1737637525085973400002342187606649958963/10000000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": null,
+  "minimal_polynomial": null
+ },
+ "status": "proven",
+ "credit": {
+  "found": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "November 2026"
+  },
+  "trivial": false
+ },
+ "proof": {
+  "id": "hendren-2026-disk9",
+  "title": "E. Hendren, Nine points in a disk: Heilbronn's problem and exact pair-marginal certificates, Zenodo (November 2026)",
+  "url": "https://doi.org/10.5281/zenodo.24697754"
+ },
+ "coordinates_source": {
+  "kind": "reconstructed",
+  "ref": "heilbronn-site search/attack.py (circle variant)",
+  "note": "re-derived by basin hopping with trust-region SLP polish at the published value; the published coordinates were not preserved",
+  "basis": "value"
+ },
+ "coordinates_reconstructed": true,
+ "symmetry": {
+  "group": "D1",
+  "order": 2,
+  "approx": false,
+  "label": "Mirror symmetric",
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved.",
+  "The 2007 value, 0.0553107189…, sits slightly below the proven optimum 0.0553107202… (Hendren, 2026): the configuration is unique up to rotation and reflection."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn",
+  "hendren-2026-disk9"
+ ],
+ "verify": {
+  "n": 9,
+  "triples_checked": 84,
+  "value": "0.0553107202838799900778553359589",
+  "value_fraction": "1737637525085973400002342187606649958963/10000000000000000000000000000000000000000",
+  "min_triple": [
+   1,
+   2,
+   8
+  ],
+  "num_min_ties": 11,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

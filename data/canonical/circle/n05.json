@@ -1,0 +1,84 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 5,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "0.000000000000000000000000000000",
+   "1.000000000000000000000000000000"
+  ],
+  [
+   "-0.951056516295153572116439333379",
+   "0.309016994374947424102293417182"
+  ],
+  [
+   "-0.587785252292473129168705954639",
+   "-0.809016994374947424102293417182"
+  ],
+  [
+   "0.587785252292473129168705954639",
+   "-0.809016994374947424102293417182"
+  ],
+  [
+   "0.951056516295153572116439333379",
+   "0.309016994374947424102293417182"
+  ]
+ ],
+ "value": {
+  "decimal": "0.209181763077398888371840695948",
+  "fraction": "164290972537229251883021589014700384975966655506487397603649/250000000000000000000000000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": "sqrt(5*(5 - sqrt(5))/2)/(4*pi)",
+  "minimal_polynomial": null,
+  "exact_display": "√(5(5 − √5)/2) / (4π)",
+  "exact_decimal": "0.209181763077398888371840695948723963470744512",
+  "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><msqrt><mfrac><mrow><mrow><mn>5</mn><mrow><mo fence=\"true\">(</mo><mrow><mn>5</mn><mo>−</mo><msqrt><mn>5</mn></msqrt></mrow><mo fence=\"true\">)</mo></mrow></mrow></mrow><mrow><mn>2</mn></mrow></mfrac></msqrt></mrow><mrow><mrow><mn>4</mn><mi>π</mi></mrow></mrow></mfrac></math>"
+ },
+ "status": "record",
+ "credit": {
+  "found": null,
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": {
+  "kind": "exact-construction",
+  "ref": "data/sources/exact/constructions.py",
+  "note": "inscribed regular pentagon",
+  "basis": null
+ },
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "group": "D5",
+  "order": 10,
+  "approx": false,
+  "label": "5-fold dihedral symmetry",
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn"
+ ],
+ "verify": {
+  "n": 5,
+  "triples_checked": 10,
+  "value": "0.209181763077398888371840695948",
+  "value_fraction": "164290972537229251883021589014700384975966655506487397603649/250000000000000000000000000000000000000000000000000000000000",
+  "min_triple": [
+   1,
+   2,
+   3
+  ],
+  "num_min_ties": 5,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

@@ -28,18 +28,25 @@ import sys
 from fractions import Fraction
 
 from .parallel import pmap
-from .vendor.verify_exact import parse_points_text, verify, fraction_to_30sig
+from .vendor.verify_exact import parse_points_text, verify, PI
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "data" / "sources"
 CURATED = ROOT / "data" / "curated"
 CANONICAL = ROOT / "data" / "canonical"
 
-VARIANTS = ("square", "triangle", "convex")
+VARIANTS = ("square", "triangle", "convex", "circle")
 # Per-variant n cap. Sizes inside the cap with neither a source nor a ledger
 # entry are skipped (no canonical row, no page), so a cap can run ahead of
 # the data. Directory names are n{n:02d}, so n = 100 is "n100".
-N_MAX = {"square": 100, "triangle": 100, "convex": 100}
+N_MAX = {"square": 100, "triangle": 100, "convex": 100, "circle": 100}
+
+
+def normalized(variant, frac):
+    """The normalized value as an exact rational where it is one; for the
+    circle, the raw disk area / pi with pi to 100 digits (only ever compared
+    against the ledger's few-digit decimals, so that is exact enough)."""
+    return frac / PI if variant == "circle" else frac
 
 
 def ns(variant):
@@ -48,7 +55,8 @@ def ns(variant):
 
 NS = range(3, max(N_MAX.values()) + 1)
 
-FRAMES = {"square": "unit-square", "triangle": "right", "convex": "free"}
+FRAMES = {"square": "unit-square", "triangle": "right", "convex": "free",
+          "circle": "unit-disk"}
 
 MONTHS = ("January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December")
@@ -399,9 +407,9 @@ def _ingest_entry(variant, n, ctx):
             res = verify(variant, pts)
         if res["feasible"] and (best is None or res["_value"] > best[1]["_value"]):
             print(f"  REGRESSION {key}: sources now top out at "
-                  f"{fraction_to_30sig(best[1]['_value'])[:18] if best else 'nothing'} "
+                  f"{best[1]['value'][:18] if best else 'nothing'} "
                   f"but the committed canonical holds "
-                  f"{fraction_to_30sig(res['_value'])[:18]} ({sticky['kind']}: "
+                  f"{res['value'][:18]} ({sticky['kind']}: "
                   f"{sticky['ref']}) — keeping the canonical coordinates; a "
                   f"source directory was overwritten with a lower-valued "
                   f"configuration. Delete {path.relative_to(ROOT)} to lower "
@@ -424,7 +432,7 @@ def _ingest_entry(variant, n, ctx):
                             refs_by_config.get(key), proof_for(key))
     else:
         cand, res = best
-        value = res["_value"]
+        value = normalized(variant, res["_value"])
         if entry is None:
             rel = "NEW"
         elif window is None:
@@ -435,7 +443,7 @@ def _ingest_entry(variant, n, ctx):
             rel = "IMPROVES"
         else:
             rel = "OK"
-        row = (key, rel, cand["kind"], fraction_to_30sig(value)[:12])
+        row = (key, rel, cand["kind"], res["value"][:12])
         doc = canonical_doc(variant, n, entry, cand, res, rel,
                             overrides.get(key), changelog.get(key),
                             refs_by_config.get(key), proof_for(key))
@@ -492,9 +500,15 @@ def canonical_doc(variant, n, entry, cand, res, page_relation, override, changel
         "value": {
             "decimal": res["value"] if res else None,
             "fraction": res["value_fraction"] if res else None,
+            # circle: "1/pi" — fraction is the raw minimal area in the
+            # unit-radius disk, the value is fraction / pi
+            **({"scale": res["value_scale"]} if res and res.get("value_scale") else {}),
             "exact_text": entry["exact_text"] if entry else None,
             "exact_sympy": None,
             "minimal_polynomial": None,
+            # GAP rows (a ledger value, no coordinates yet): the reported
+            # value, so tables show it instead of nothing
+            **({"reported": entry["decimal"]} if res is None and entry else {}),
         },
         "status": status,
         "credit": {
@@ -612,6 +626,10 @@ def finalize_exact(doc, res):
             a, b = P.refine_root(a, b, eps=sympy.Rational(1, 10 ** 58))
         root = (a + b) / 2
         decs["poly"] = mpmath.mpf(str(sympy.N(root, 55))) * p.get("scale", 1)
+        if doc["variant"] == "circle":
+            # circle polynomials describe pi*A, the raw minimal area in the
+            # unit-radius disk (A itself is transcendental)
+            decs["poly"] /= mpmath.pi
 
     vals = list(decs.values())
     if len(vals) == 2 and abs(vals[0] - vals[1]) > abs(vals[0]) * mpmath.mpf(10) ** -40:
@@ -624,6 +642,8 @@ def finalize_exact(doc, res):
     if res is not None:
         coord = res["_value"]
         coord_mp = mpmath.mpf(coord.numerator) / mpmath.mpf(coord.denominator)
+        if doc["variant"] == "circle":
+            coord_mp /= mpmath.pi
         rel = abs(coord_mp / exact - 1)
         if rel > mpmath.mpf(10) ** -9:
             print(f"  WARN {doc['variant']}/{doc['n']}: curated exact value "

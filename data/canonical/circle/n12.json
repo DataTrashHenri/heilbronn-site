@@ -1,0 +1,109 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 12,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "-0.29329908742860832937",
+   "-0.28963254585697884024"
+  ],
+  [
+   "-0.25273853533965845441",
+   "0.96753461579127186809"
+  ],
+  [
+   "0.93083983069301656776",
+   "0.3654274341034020046"
+  ],
+  [
+   "0.6135323828802163686",
+   "-0.78966956073874570016"
+  ],
+  [
+   "0.37710770875494974395",
+   "0.92616940998803884416"
+  ],
+  [
+   "-0.78188935651980541012",
+   "0.62341722318287343333"
+  ],
+  [
+   "0.96427882398589057923",
+   "-0.26488931577620838411"
+  ],
+  [
+   "-0.14895047417320410814",
+   "-0.98884465728625830677"
+  ],
+  [
+   "-0.10417959876059684765",
+   "0.3988207335484705851"
+  ],
+  [
+   "-0.99064009163516253408",
+   "-0.13649984924928210139"
+  ],
+  [
+   "0.39747868618921666783",
+   "-0.10918818769147223268"
+  ],
+  [
+   "-0.71154028864622417042",
+   "-0.70264530001505594951"
+  ]
+ ],
+ "value": {
+  "decimal": "0.0333956035708861157985132551039",
+  "fraction": "2098307656809857745456080206927200636521/20000000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": null,
+  "minimal_polynomial": null
+ },
+ "status": "record",
+ "credit": {
+  "found": null,
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": {
+  "kind": "reconstructed",
+  "ref": "heilbronn-site search/attack.py (circle variant)",
+  "note": "re-derived by basin hopping with trust-region SLP polish at the published value; the published coordinates were not preserved",
+  "basis": "value"
+ },
+ "coordinates_reconstructed": true,
+ "symmetry": {
+  "group": "D3",
+  "order": 6,
+  "approx": false,
+  "label": "3-fold dihedral symmetry",
+  "reported": null
+ },
+ "notes": [
+  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+ ],
+ "changelog": [],
+ "references": [
+  "friedman-circles",
+  "mathworld-heilbronn"
+ ],
+ "verify": {
+  "n": 12,
+  "triples_checked": 220,
+  "value": "0.0333956035708861157985132551039",
+  "value_fraction": "2098307656809857745456080206927200636521/20000000000000000000000000000000000000000",
+  "min_triple": [
+   2,
+   7,
+   10
+  ],
+  "num_min_ties": 18,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

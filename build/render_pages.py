@@ -23,7 +23,7 @@ SOURCES_DIR = pathlib.Path(__file__).resolve().parent.parent / "data" / "sources
 CANONICAL = ROOT / "data" / "canonical"
 DIST = ROOT / "dist" / "heilbronn"
 
-VARIANTS = ("square", "triangle", "convex")
+VARIANTS = ("square", "triangle", "convex", "circle")
 NS = list(range(3, max(N_MAX.values()) + 1))  # union over variants; missing docs are skipped
 BASE = "/heilbronn"
 SITE_ORIGIN = "https://math.tejstead.com"
@@ -70,9 +70,24 @@ META = {
             "the convex hull of the point set itself. The objective A is thus the minimal triangle "
             "area divided by the convex hull area. Optimality has been established for n ≤ 8.</p>"),
     },
+    "circle": {
+        "title": "The Heilbronn Problem for Circles",
+        "short": "Circle",
+        "card_title": "Circles",
+        "blurb": "Optimal point arrangements in a disk of unit area.",
+        "intro": (
+            "<p>Place <em>n</em> points in a disk of unit area. Coordinates are stored in the "
+            "unit-<em>radius</em> disk x² + y² ≤ 1, which has area π, so the value shown is the "
+            "minimal triangle area divided by π. Feasibility is checked exactly; π enters only the "
+            "displayed decimal. Literature that works in the unit-radius disk without normalizing "
+            "reports values π times larger. The values for n ≤ 16 were collected on Erich Friedman's "
+            "Packing Center (2007), with many entries by David Cantrell. n = 3 is classical; the "
+            "proofs for n = 8, 9 and 10 (Hendren, 2026) are AI-assisted computer searches whose "
+            "certificates have so far been replayed only by their author.</p>"),
+    },
 }
 
-INDEX_THUMBS = {"square": 16, "triangle": 9, "convex": 18}
+INDEX_THUMBS = {"square": 16, "triangle": 9, "convex": 18, "circle": 10}
 
 
 def load_docs():
@@ -112,8 +127,15 @@ def pretty_poly(p):
     return s.replace("-", "−")
 
 
+def best_decimal(doc):
+    """Exact closed form if known, else the coordinates' exact value, else
+    (rows without coordinates) the value the ledger reports."""
+    v = doc["value"]
+    return v.get("exact_decimal") or v.get("decimal") or v.get("reported")
+
+
 def short_value(doc, digits=8):
-    d = doc["value"].get("exact_decimal") or doc["value"]["decimal"]
+    d = best_decimal(doc)
     if d is None:
         return "?"
     if len(d) <= digits + 2:
@@ -137,7 +159,7 @@ def fmt_dec(dec, limit=18):
 
 def card_value(doc):
     """Value for a preview card: 8 decimals, with an ellipsis when cut."""
-    full = (doc["value"].get("exact_decimal") or doc["value"]["decimal"]).rstrip("0")
+    full = best_decimal(doc).rstrip("0")
     short = short_value(doc)
     return short if len(full) <= len(short) else short + "…"
 
@@ -145,7 +167,7 @@ def card_value(doc):
 def fixed8(doc):
     """Uniform 8-decimal rendering for the values table (truncated, which
     keeps every entry a valid lower bound)."""
-    d = doc["value"].get("exact_decimal") or doc["value"]["decimal"]
+    d = best_decimal(doc)
     if d is None:
         return None
     if "." not in d:
@@ -364,6 +386,8 @@ def render_all(env, docs, derived_map, assets):
             value_fraction=val.get("fraction"),
             value_short=short_value(doc),
             poly=pretty_poly(val.get("minimal_polynomial")),
+            # circle polynomials describe πA (A itself is transcendental)
+            poly_over_pi=(v == "circle"),
             poly_which=(val.get("exact_poly") or {}).get("which"),
             poly_note=(val.get("exact_poly") or {}).get("note"),
             figure=figure,
@@ -425,7 +449,7 @@ def render_all(env, docs, derived_map, assets):
                 continue
             derived = derived_map.get((v, n))
             val = doc["value"]
-            dec = val.get("exact_decimal") or val.get("decimal")
+            dec = best_decimal(doc)
             # Rendered with |safe (for the proof link), so escape the names.
             credit_lines = []
             c = doc["credit"]
@@ -500,7 +524,7 @@ def render_all(env, docs, derived_map, assets):
     write_card(DIST / "og.png", figure_svg("square", docs[("square", 16)]["points"],
                                            derived_map[("square", 16)]),
                "Record tables", f"n = 3 to {max(n for _, n in docs)}",
-               "square · triangle · convex")
+               "square · triangle · convex · circle")
     write_icons(docs[("square", 8)]["points"], DIST, DIST.parent)
     events = record_events()
     (DIST / "records.xml").write_text(atom(events, SITE_ORIGIN, BASE))
@@ -517,6 +541,7 @@ def render_all(env, docs, derived_map, assets):
 RECON_LABELS = {
     "figure": "re-derived from figure",
     "value-and-symmetry": "re-derived (value + symmetry)",
+    "value": "re-derived (value)",
     "tightened-original": "tightened originals",
     "original-this-site": "new configuration (this site)",
 }
@@ -569,6 +594,10 @@ exact value for square n = 24.</li>
 <li><a href="https://github.com/google-deepmind/alphaevolve_results">google-deepmind/alphaevolve_results</a>
 — the original AlphaEvolve constructions (triangle n = 11, convex n = 13, 14).</li>
 <li>Published exact constructions from the proofs (see the bibliography).</li>
+<li>The circle values for n ≤ 16 come from Erich Friedman's Packing Center
+page for circles (2007, with many entries by David Cantrell), as preserved on
+MathWorld; the coordinates here are this site's re-derivations at those values.
+Ethan Hendren's AI-assisted proofs cover the disk at n = 8, 9 and 10.</li>
 <li>Local reconstruction: for configurations whose coordinates were never
 published (mostly David Cantrell's), we re-derive them by numerical
 optimization seeded from the record figures, and accept a reconstruction
@@ -613,10 +642,13 @@ re-verified by CI, and the in-browser
 
 <h2>Normalization conventions</h2>
 <p>The container has <strong>unit area</strong>. Beware when comparing with papers: work in the unit
-<em>right</em> triangle (area ½) quotes triangle values half as large, and the
-retired circle variant used a unit-<em>radius</em> disk (area π). The triangle
-problem is affine-invariant, so coordinates are stored in the right frame
-(0,0),(1,0),(0,1) and displayed equilateral.</p>
+<em>right</em> triangle (area ½) quotes triangle values half as large, and
+work in the unit-<em>radius</em> disk (area π) quotes circle values π times as
+large. The triangle problem is affine-invariant, so coordinates are stored in the
+right frame (0,0),(1,0),(0,1) and displayed equilateral. Circle coordinates are
+stored in the unit-radius disk x² + y² ≤ 1, where feasibility is an exact
+rational test; the exact rational of a circle entry is its raw minimal area πA,
+and only the displayed value divides by π.</p>
 
 <h2>Historical Origin &amp; Attribution</h2>
 <p>These record tables build on the work of Erich Friedman, whose Packing Center
@@ -649,7 +681,8 @@ def trend_gaps(docs):
             m = mean(v, lo, hi)
             if base and m is not None:
                 rows.append((lo, hi, 100 * (m / base - 1)))
-        out[v] = rows
+        if rows:  # the circle table does not reach n > 36 yet
+            out[v] = rows
     return out
 
 
