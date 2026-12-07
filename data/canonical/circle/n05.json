@@ -30,11 +30,11 @@
   "fraction": "164290972537229251883021589014700384975966655506487397603649/250000000000000000000000000000000000000000000000000000000000",
   "scale": "1/pi",
   "exact_text": null,
-  "exact_sympy": "sqrt(5*(5 - sqrt(5))/2)/(4*pi)",
+  "exact_sympy": "sqrt(50 - 10*sqrt(5))/(8*pi)",
   "minimal_polynomial": null,
-  "exact_display": "√(5(5 − √5)/2) / (4π)",
+  "exact_display": "√(50 − 10√5) / (8π)",
   "exact_decimal": "0.209181763077398888371840695948723963470744512",
-  "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><msqrt><mfrac><mrow><mrow><mn>5</mn><mrow><mo fence=\"true\">(</mo><mrow><mn>5</mn><mo>−</mo><msqrt><mn>5</mn></msqrt></mrow><mo fence=\"true\">)</mo></mrow></mrow></mrow><mrow><mn>2</mn></mrow></mfrac></msqrt></mrow><mrow><mrow><mn>4</mn><mi>π</mi></mrow></mrow></mfrac></math>"
+  "exact_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><msqrt><mrow><mn>50</mn><mo>−</mo><mrow><mn>10</mn><msqrt><mn>5</mn></msqrt></mrow></mrow></msqrt></mrow><mrow><mrow><mn>8</mn><mi>π</mi></mrow></mrow></mfrac></math>"
  },
  "status": "record",
  "credit": {
@@ -58,12 +58,13 @@
   "reported": null
  },
  "notes": [
-  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+  "The inscribed regular pentagon, listed by Friedman without proof. Optimal as a direct corollary of Gronchi and Longinetti's ear bound (2008) and the maximal-area inscribed pentagon, as noted by Hendren (2026); no published statement with proof is known."
  ],
  "changelog": [],
  "references": [
   "friedman-circles",
-  "mathworld-heilbronn"
+  "mathworld-heilbronn",
+  "hendren-2026-disk8"
  ],
  "verify": {
   "n": 5,

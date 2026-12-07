@@ -51,7 +51,10 @@
  },
  "status": "proven",
  "credit": {
-  "found": null,
+  "found": {
+   "name": "David Cantrell",
+   "date": "July 2006"
+  },
   "proved": {
    "name": "Ethan Hendren",
    "date": "November 2026"
@@ -78,8 +81,8 @@
   "reported": null
  },
  "notes": [
-  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved.",
-  "The 2007 value, 0.0553107189…, sits slightly below the proven optimum 0.0553107202… (Hendren, 2026): the configuration is unique up to rotation and reflection."
+  "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026).",
+  "The value recorded by Friedman, 0.0553107189…, sits slightly below the proven optimum 0.0553107202… (Hendren, 2026): Cantrell's configuration, polished. The optimum is unique up to rotation and reflection."
  ],
  "changelog": [],
  "references": [

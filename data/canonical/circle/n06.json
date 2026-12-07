@@ -62,12 +62,13 @@
   "reported": null
  },
  "notes": [
-  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+  "The inscribed regular hexagon, listed by Friedman without proof. Hendren (2026) derives optimality from Dress, Yang and Zeng's six-point bound (1995, as quoted by Yang and Zeng) and the maximal-area hexagon; no published statement with proof is known."
  ],
  "changelog": [],
  "references": [
   "friedman-circles",
-  "mathworld-heilbronn"
+  "mathworld-heilbronn",
+  "hendren-2026-disk8"
  ],
  "verify": {
   "n": 6,

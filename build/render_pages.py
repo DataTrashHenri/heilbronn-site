@@ -80,12 +80,14 @@ META = {
             "unit-<em>radius</em> disk x² + y² ≤ 1, which has area π, so the value shown is the "
             "minimal triangle area divided by π. Feasibility is checked exactly; π enters only the "
             "displayed decimal. Literature that works in the unit-radius disk without normalizing "
-            "reports values π times larger. The values for n ≤ 16 were collected on Erich Friedman's "
-            "Packing Center (2007), with many entries by David Cantrell; n = 11 and 13 have since "
-            "been improved, and the entries for n = 17 to 26 are first entries from this site's "
-            "search (December 2026), lightly optimized. n = 3 is classical; the "
-            "proofs for n = 8, 9 and 10 (Hendren, 2026) are AI-assisted computer searches whose "
-            "certificates have so far been replayed only by their author.</p>"),
+            "reports values π times larger.</p>"
+            "<p>For n ≤ 7 the best configurations are the inscribed regular polygons; for "
+            "n = 8 to 16 they were found by David Cantrell in 2006–2007 and collected on Erich "
+            "Friedman's Packing Center. This site's search improved n = 11 and 13 and gave first "
+            "entries for n = 17 to 26 (December 2026, lightly optimized). n = 3 is classical and "
+            "n = 4 elementary (Hendren, 2026); the proofs for n = 8, 9 and 10 (Hendren, 2026) are "
+            "AI-assisted computer searches whose certificates have so far been replayed only by "
+            "their author.</p>"),
     },
 }
 
@@ -469,6 +471,11 @@ def render_all(env, docs, derived_map, assets):
                                     + (f", {html.escape(c['proved']['date'])}" if c["proved"]["date"] else "") + ".")
             if c.get("numerical"):
                 credit_lines.append(numerical_line(doc, html.escape(c["numerical"]["name"])))
+            if not credit_lines and doc.get("notes"):
+                # No finder on record (circle n = 5–7, the regular polygons):
+                # the curated note says what is known instead of a blank.
+                # First sentence only; the entry page carries the rest.
+                credit_lines.append(doc["notes"][0].split(". ")[0].rstrip(".") + ".")
             symline = None
             if derived:
                 sym = derived["symmetry"]

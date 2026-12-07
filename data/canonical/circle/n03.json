@@ -50,12 +50,13 @@
   "reported": null
  },
  "notes": [
-  "The largest triangle inscribed in a circle is equilateral."
+  "The largest triangle inscribed in a circle is equilateral (classical; Fejes Tóth's maximal inscribed polygons)."
  ],
  "changelog": [],
  "references": [
   "friedman-circles",
-  "mathworld-heilbronn"
+  "mathworld-heilbronn",
+  "hendren-2026-disk8"
  ],
  "verify": {
   "n": 3,

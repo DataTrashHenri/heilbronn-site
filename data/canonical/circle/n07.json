@@ -66,12 +66,13 @@
   "reported": null
  },
  "notes": [
-  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+  "The inscribed regular heptagon, listed by Friedman without proof. Optimal as a corollary of Gronchi and Longinetti (2008, Thm. 4.1), Yang and Zeng's bound 1/9 (1995) and the maximal inscribed polygon, as noted by Hendren (2026), who makes no first-proof claim."
  ],
  "changelog": [],
  "references": [
   "friedman-circles",
-  "mathworld-heilbronn"
+  "mathworld-heilbronn",
+  "hendren-2026-disk8"
  ],
  "verify": {
   "n": 7,
