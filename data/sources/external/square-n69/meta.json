@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 1008531544086809633, trial 4307, polish from relink-opencl parents=99348e721e2ff28d4136d907f22da2d98d992ad3f05c0d77ff57c76e6e504bf4,ee97cda7d18bd6da4d6691a53e4964d4ea14ebc14a047480b219a333981cfbd2 batch=111 lane=14 size=32 steps=8 version=1",
+  "ref": "Ryzen numerical search, seed 4153807644548113021, trial 2922, crop from campaign n=70 ticket 2559 remove 48",
   "credit": "Henri Roeck, December 2026",
-  "note": "Matched and recombined two elite unit-square configurations, relaxed the candidate on an Intel Arc B580, and refined it by successive linear programming on a Ryzen 7 9800X3D."
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
