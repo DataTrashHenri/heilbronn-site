@@ -1,5 +1,5 @@
 {
- "ref": "Search code written by Claude (Anthropic, Opus 5.5), run on a local GPU: batched soft-min ascent with a trimmed objective, basin hopping, point insertion, affine refit, exact SLSQP polish. Seeded from the n=73 configuration of PR #281 (Henri Roeck / Astra 6.2) and neighbouring sizes.",
- "credit": "Marino Kühne, November 2026",
- "note": "Found with Claude by local search and laddering from the PR #281 configurations; improves the PR #281 value for n=73."
+  "ref": "Ryzen numerical search, seed 5765463483879599970, trial 7281, exchange from elite",
+  "credit": "Henri Roeck, November 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
