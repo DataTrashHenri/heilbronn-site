@@ -1,5 +1,5 @@
 {
-  "ref": "AI-assisted numerical search for Henri Roeck, 27 November 2026, using the published 71-point square of Nathan Sudermann-Merx: https://math.tejstead.com/heilbronn/square/71/",
-  "credit": "Henri Roeck, November 2026",
-  "note": "Added a point below the published 71-point square using a search along line segments, refitted the hull and refined all points by successive linear programming."
+ "ref": "Search code written by Claude (Anthropic, Opus 5.5), run on a local GPU: batched soft-min ascent with a trimmed objective, basin hopping, point insertion, affine refit, exact SLSQP polish. Seeded from the n=72 configuration of PR #281 (Henri Roeck / Astra 6.2) and neighbouring sizes.",
+ "credit": "Marino Kühne, November 2026",
+ "note": "Found with Claude by local search and laddering from the PR #281 configurations; improves the PR #281 value for n=72."
 }
