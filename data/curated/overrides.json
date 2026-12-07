@@ -448,5 +448,10 @@
   "notes": [
    "Improves the 2007 value 0.0349419… (Erich Friedman's Packing Center page for circles, as preserved on MathWorld) by 3.8%."
   ]
+ },
+ "circle/13": {
+  "notes": [
+   "Improves the 2007 value 0.0272659… (Erich Friedman's Packing Center page for circles, as preserved on MathWorld) by 0.04%."
+  ]
  }
 }

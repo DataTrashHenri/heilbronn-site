@@ -1,0 +1,131 @@
+{
+ "schema_version": 1,
+ "variant": "circle",
+ "n": 18,
+ "frame": "unit-disk",
+ "points": [
+  [
+   "-0.05756011985578902284",
+   "0.99834204188854391848"
+  ],
+  [
+   "-0.44473279680540178659",
+   "0.89566329580129888654"
+  ],
+  [
+   "-0.89336962986940126642",
+   "0.44932249490428249595"
+  ],
+  [
+   "-0.99803356580392194597",
+   "0.06268174797106891256"
+  ],
+  [
+   "-0.83580951001361316295",
+   "-0.54901954698426163659"
+  ],
+  [
+   "-0.5533007689985210975",
+   "-0.83298154783022959612"
+  ],
+  [
+   "0.05756011985578916912",
+   "-0.99834204188854391961"
+  ],
+  [
+   "0.44473279680540162006",
+   "-0.89566329580129899756"
+  ],
+  [
+   "0.89336962986940151529",
+   "-0.44932249490428200985"
+  ],
+  [
+   "0.99803356580392194711",
+   "-0.06268174797106889175"
+  ],
+  [
+   "0.83580951001361281083",
+   "0.54901954698426203016"
+  ],
+  [
+   "0.55330076899852028157",
+   "0.83298154783023020395"
+  ],
+  [
+   "0.56375563060268929493",
+   "0.14950879722703525054"
+  ],
+  [
+   "0.15239939881347533412",
+   "0.56298109624196290834"
+  ],
+  [
+   "-0.41135623178921421061",
+   "0.41347229901492732473"
+  ],
+  [
+   "-0.56375563060268973902",
+   "-0.14950879722703502849"
+  ],
+  [
+   "-0.15239939881347561168",
+   "-0.56298109624196246425"
+  ],
+  [
+   "0.41135623178921348896",
+   "-0.41347229901492732473"
+  ]
+ ],
+ "value": {
+  "decimal": "0.0146861804441255533037539657139",
+  "fraction": "57672495740698656491776110470070437369/1250000000000000000000000000000000000000",
+  "scale": "1/pi",
+  "exact_text": null,
+  "exact_sympy": null,
+  "minimal_polynomial": null
+ },
+ "status": "record",
+ "credit": {
+  "found": {
+   "name": "Tej Stead",
+   "date": "December 2026"
+  },
+  "proved": null,
+  "trivial": false
+ },
+ "proof": null,
+ "coordinates_source": {
+  "kind": "external",
+  "ref": "this site's search campaign, December 2026: circle campaign (search/fastheil.py disk polish)",
+  "note": "Found by this site's search: symmetric polygon-plus-ring seeds, insertion from n − 1 and basin hopping, trust-region SLP polish. Coordinates are the double-precision optimum, truncated toward zero.",
+  "basis": null
+ },
+ "coordinates_reconstructed": false,
+ "symmetry": {
+  "group": "D6",
+  "order": 12,
+  "approx": false,
+  "label": "6-fold dihedral symmetry",
+  "reported": null
+ },
+ "notes": [],
+ "changelog": [],
+ "references": [],
+ "verify": {
+  "n": 18,
+  "triples_checked": 816,
+  "value": "0.0146861804441255533037539657139",
+  "value_fraction": "57672495740698656491776110470070437369/1250000000000000000000000000000000000000",
+  "min_triple": [
+   5,
+   16,
+   17
+  ],
+  "num_min_ties": 36,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
+}

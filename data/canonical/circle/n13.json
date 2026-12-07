@@ -3,35 +3,114 @@
  "variant": "circle",
  "n": 13,
  "frame": "unit-disk",
- "points": null,
+ "points": [
+  [
+   "-0.19173767523350224162",
+   "-0.35948320804174255238"
+  ],
+  [
+   "-0.01865873432215805344",
+   "0.99982591066319892458"
+  ],
+  [
+   "0.95330847282773306488",
+   "0.30199827091368473395"
+  ],
+  [
+   "0.54105797629073857421",
+   "-0.84098529493218284713"
+  ],
+  [
+   "0.57797853391555187307",
+   "0.74779021484611418735"
+  ],
+  [
+   "-0.59765973536470516827",
+   "0.80174986169240501427"
+  ],
+  [
+   "0.9702009976002541336",
+   "-0.24230151517370174252"
+  ],
+  [
+   "-0.11785823558066724214",
+   "-0.99303043070482577281"
+  ],
+  [
+   "0.04189006190293525361",
+   "0.48517627153839582021"
+  ],
+  [
+   "-0.86787825268439466874",
+   "-0.28017760440923616949"
+  ],
+  [
+   "0.44930819018811068987",
+   "-0.14733915018841306499"
+  ],
+  [
+   "-0.63412721685084749712",
+   "-0.7732287325552499313"
+  ],
+  [
+   "-0.8516926974858931576",
+   "0.41885347574207720811"
+  ]
+ ],
  "value": {
-  "decimal": null,
-  "fraction": null,
+  "decimal": "0.0272759017818031593251749990104",
+  "fraction": "107112215822186946090046106412067268443/1250000000000000000000000000000000000000",
+  "scale": "1/pi",
   "exact_text": null,
   "exact_sympy": null,
-  "minimal_polynomial": null,
-  "reported": "0.02726586326658908"
+  "minimal_polynomial": null
  },
  "status": "record",
  "credit": {
-  "found": null,
+  "found": {
+   "name": "Tej Stead",
+   "date": "December 2026"
+  },
   "proved": null,
   "trivial": false
  },
  "proof": null,
- "coordinates_source": null,
+ "coordinates_source": {
+  "kind": "external",
+  "ref": "this site's search campaign, December 2026: circle campaign (search/fastheil.py disk polish)",
+  "note": "Found by this site's search: symmetric polygon-plus-ring seeds, insertion from n − 1 and basin hopping, trust-region SLP polish. Improves the 2007 value 0.0272659… by 0.04%. Coordinates are the double-precision optimum, truncated toward zero.",
+  "basis": null
+ },
  "coordinates_reconstructed": false,
  "symmetry": {
-  "label": null,
+  "group": "C1",
+  "order": 1,
+  "approx": false,
+  "label": "Not symmetric",
   "reported": null
  },
  "notes": [
-  "Value from Erich Friedman's Packing Center page for circles (2007; many entries by David Cantrell), as preserved on MathWorld. The page's per-entry credits were not preserved."
+  "Improves the 2007 value 0.0272659… (Erich Friedman's Packing Center page for circles, as preserved on MathWorld) by 0.04%."
  ],
  "changelog": [],
  "references": [
   "friedman-circles",
   "mathworld-heilbronn"
  ],
- "verify": null
+ "verify": {
+  "n": 13,
+  "triples_checked": 286,
+  "value": "0.0272759017818031593251749990104",
+  "value_fraction": "107112215822186946090046106412067268443/1250000000000000000000000000000000000000",
+  "min_triple": [
+   2,
+   7,
+   10
+  ],
+  "num_min_ties": 17,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
 }

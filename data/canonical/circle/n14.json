@@ -3,14 +3,71 @@
  "variant": "circle",
  "n": 14,
  "frame": "unit-disk",
- "points": null,
+ "points": [
+  [
+   "-0.67268693856959258043",
+   "-0.73992721444603534546"
+  ],
+  [
+   "-0.22967128187133573069",
+   "-0.96418972792706869601"
+  ],
+  [
+   "0.39619944440120648448",
+   "-0.91816447342302200643"
+  ],
+  [
+   "0.82006533968311490223",
+   "-0.57226990017859347137"
+  ],
+  [
+   "0.99848128900198207524",
+   "-0.05509188245958045876"
+  ],
+  [
+   "0.8257461094194312734",
+   "0.54822813858378471874"
+  ],
+  [
+   "0.46240714608647409673",
+   "0.88666771185611704023"
+  ],
+  [
+   "-0.05291813810689295627",
+   "0.94912169958399561497"
+  ],
+  [
+   "-0.68237494163119927215",
+   "0.7310023522765281001"
+  ],
+  [
+   "-0.92154605029199105772",
+   "0.38826907833515543803"
+  ],
+  [
+   "-0.90910069422551298412",
+   "-0.27779175243430825892"
+  ],
+  [
+   "0.28351094471999088719",
+   "0.1890215378601355356"
+  ],
+  [
+   "-0.20657570601005120769",
+   "0.14415565801545560109"
+  ],
+  [
+   "-0.07959979121993593365",
+   "-0.33131777916193205779"
+  ]
+ ],
  "value": {
-  "decimal": null,
-  "fraction": null,
+  "decimal": "0.0241461129514086244221720515237",
+  "fraction": "758572510608946946394281560166323724043/10000000000000000000000000000000000000000",
+  "scale": "1/pi",
   "exact_text": null,
   "exact_sympy": null,
-  "minimal_polynomial": null,
-  "reported": "0.02414611295141071"
+  "minimal_polynomial": null
  },
  "status": "record",
  "credit": {
@@ -19,10 +76,18 @@
   "trivial": false
  },
  "proof": null,
- "coordinates_source": null,
- "coordinates_reconstructed": false,
+ "coordinates_source": {
+  "kind": "reconstructed",
+  "ref": "heilbronn-site search/attack.py (circle variant)",
+  "note": "re-derived by basin hopping with trust-region SLP polish at the published value; the published coordinates were not preserved",
+  "basis": "value"
+ },
+ "coordinates_reconstructed": true,
  "symmetry": {
-  "label": null,
+  "group": "D1",
+  "order": 2,
+  "approx": false,
+  "label": "Mirror symmetric",
   "reported": null
  },
  "notes": [
@@ -33,5 +98,20 @@
   "friedman-circles",
   "mathworld-heilbronn"
  ],
- "verify": null
+ "verify": {
+  "n": 14,
+  "triples_checked": 364,
+  "value": "0.0241461129514086244221720515237",
+  "value_fraction": "758572510608946946394281560166323724043/10000000000000000000000000000000000000000",
+  "min_triple": [
+   3,
+   7,
+   11
+  ],
+  "num_min_ties": 24,
+  "feasible": true,
+  "violations": [],
+  "hull_vertex_count": null,
+  "value_scale": "1/pi"
+ }
 }

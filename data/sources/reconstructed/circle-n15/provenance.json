@@ -1,0 +1,7 @@
+{
+ "ref": "heilbronn-site search/attack.py (circle variant)",
+ "note": "re-derived by basin hopping with trust-region SLP polish at the published value; the published coordinates were not preserved",
+ "date": "2026-12-07",
+ "method": "symmetric seeds + basin hopping, 12 workers",
+ "basis": "value"
+}
