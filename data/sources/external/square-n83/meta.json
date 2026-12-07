@@ -1,5 +1,5 @@
 {
-  "ref": "Heilbronn-Qwen-Lab size-rotation search, night of 2026-12-06 (run r17-n83, seed 93083, Intel Arc B580 dense screen)",
-  "credit": "Henri Roeck, December 2026",
-  "note": "Found by GPU dense-screen search with softmin polishing from the then-best configuration. Beats the current record by about 7e-21 (a tie to 12 decimals); the exact difference is certified in the lab's certificates."
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
 }
