@@ -60,8 +60,8 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Tej Stead",
-   "date": "December 2026"
+   "name": "David Cantrell",
+   "date": "August 2006"
   },
   "proved": null,
   "trivial": false
@@ -70,7 +70,7 @@
  "coordinates_source": {
   "kind": "external",
   "ref": "this site's search campaign, December 2026: search/attack.py circle (basin hopping with trust-region SLP polish)",
-  "note": "Found by this site's search when the circle table was added; improves the 2007 value 0.0349419… by 3.8%. Coordinates are the SLP-polished double-precision optimum, truncated toward zero.",
+  "note": "This site's search, December 2026: an independent rediscovery of David Cantrell's configuration (August 2006). An earlier note here claimed a 3.8% improvement; that compared against MathWorld's erroneous value 0.0349419…. Coordinates are the double-precision optimum, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,
@@ -82,12 +82,14 @@
   "reported": null
  },
  "notes": [
-  "Improves David Cantrell's value 0.0349419… (2006–2007) by 3.8%."
+  "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026).",
+  "MathWorld lists 0.0349419…, a transcription error: Friedman's page gives .113+ for the unit-radius disk, i.e. 0.03627 per unit area (Yang, 2026)."
  ],
  "changelog": [],
  "references": [
   "friedman-circles",
-  "mathworld-heilbronn"
+  "mathworld-heilbronn",
+  "yang-2026-disk"
  ],
  "verify": {
   "n": 11,

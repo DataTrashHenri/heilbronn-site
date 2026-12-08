@@ -5,65 +5,65 @@
  "frame": "unit-disk",
  "points": [
   [
-   "0.4373602802676582",
-   "-0.8992863755468529"
+   "0.786499799846926615375693930280731",
+   "0.617590531696158998652628941829267"
   ],
   [
-   "0.49922954526865987",
-   "0.1372789224518676"
+   "0.180942503653202439767674958829984",
+   "0.983493675816835551114025498961935"
   ],
   [
-   "-0.3473247503308497",
-   "-0.10164116256093986"
+   "-0.846287204797998422196199537333214",
+   "0.532726915966511566620758609511051"
   ],
   [
-   "-0.9965525272301275",
-   "-0.08296421199074827"
+   "-0.237710290535001132699190962504222",
+   "-0.272872605038715368894895625919661"
   ],
   [
-   "0.9953753757420175",
-   "0.09606175808529271"
+   "-0.991245961654899310211419560801005",
+   "0.043801737923100693417044482202982"
   ],
   [
-   "-0.1367909885304649",
-   "0.4993634616945519"
+   "-0.794553015948279200985276955313296",
+   "-0.607194783284156335225574709212789"
   ],
   [
-   "-0.8165859950619994",
-   "0.5753785100276273"
+   "0.264717990004378700569121657230042",
+   "-0.246759045578659708830932604761099"
   ],
   [
-   "0.27987621191425666",
-   "0.960036096198745"
+   "0.433979673434219618753044579953698",
+   "-0.900922662078120940025864579868887"
   ],
   [
-   "-0.12026873582057347",
-   "-0.9927413717500247"
+   "0.853219308191560248748410371864039",
+   "-0.521552310060184979532378365052603"
   ],
   [
-   "-0.425496799109219",
-   "0.9049599294708074"
+   "0.950971813528100673451604052388575",
+   "0.146028178726100688056277476789546"
   ],
   [
-   "0.9112536280962067",
-   "-0.40928809379405967"
+   "0.3464275571041987326747998621895",
+   "0.384790308031432381864375051041013"
   ],
   [
-   "-0.7922666500271288",
-   "-0.6101750201825626"
+   "-0.281925704300825002737664366855359",
+   "0.959436239285594101617368873934325"
   ],
   [
-   "0.0898944434879281",
-   "-0.3505487086684575"
+   "-0.338243242726214495132491513043272",
+   "-0.941058716951314969875693727346225"
   ],
   [
-   "0.6826699511571647",
-   "0.7307268557998086"
+   "-0.384451903734496005369995262609257",
+   "0.346803066870852954478749170500835"
   ]
  ],
  "value": {
-  "decimal": "0.0244194248681810871540483274026",
-  "fraction": "38357942885382804275555318238289/500000000000000000000000000000000",
+  "decimal": "0.0244194248682649080785635535386",
+  "fraction": "76715885771028939751784775506633485800988522351575884799934177551/1000000000000000000000000000000000000000000000000000000000000000000",
   "scale": "1/pi",
   "exact_text": null,
   "exact_sympy": null,
@@ -72,17 +72,17 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
-   "date": "December 2026"
+   "name": "Hanyu Yang",
+   "date": "August 2026"
   },
   "proved": null,
   "trivial": false
  },
  "proof": null,
  "coordinates_source": {
-  "kind": "external",
-  "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
-  "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero (20 decimals) and checked exactly inside the disk.",
+  "kind": "paper",
+  "ref": "H. Yang, Heilbronn's triangle problem in the disk: a certified n = 14 construction, with a census for 7 <= n <= 16, Zenodo (August 2026), doi:10.5281/zenodo.22091169",
+  "note": "exactly certified coordinates from the deposit (github.com/SeverinVisionary/heilbronn-records, disk/configs/circle_n14_converged.json), CC BY 4.0",
   "basis": null
  },
  "coordinates_reconstructed": false,
@@ -94,22 +94,23 @@
   "reported": null
  },
  "notes": [
-  "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
+  "Improves David Cantrell's June 2007 configuration (0.0241461…) by 1.13%: Hanyu Yang's exactly certified construction (August 2026), structurally different from Cantrell's. Found again independently by agunet with Claude (November 2026) and by Nathan Sudermann-Merx (December 2026)."
  ],
  "changelog": [],
  "references": [
   "friedman-circles",
-  "mathworld-heilbronn"
+  "mathworld-heilbronn",
+  "yang-2026-disk"
  ],
  "verify": {
   "n": 14,
   "triples_checked": 364,
-  "value": "0.0244194248681810871540483274026",
-  "value_fraction": "38357942885382804275555318238289/500000000000000000000000000000000",
+  "value": "0.0244194248682649080785635535386",
+  "value_fraction": "76715885771028939751784775506633485800988522351575884799934177551/1000000000000000000000000000000000000000000000000000000000000000000",
   "min_triple": [
-   0,
-   2,
-   12
+   1,
+   8,
+   10
   ],
   "num_min_ties": 16,
   "feasible": true,

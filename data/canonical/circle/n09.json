@@ -88,7 +88,8 @@
  "references": [
   "friedman-circles",
   "mathworld-heilbronn",
-  "hendren-2026-disk9"
+  "hendren-2026-disk9",
+  "yang-2026-disk"
  ],
  "verify": {
   "n": 9,

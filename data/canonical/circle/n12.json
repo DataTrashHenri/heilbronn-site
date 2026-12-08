@@ -91,7 +91,8 @@
  "changelog": [],
  "references": [
   "friedman-circles",
-  "mathworld-heilbronn"
+  "mathworld-heilbronn",
+  "yang-2026-disk"
  ],
  "verify": {
   "n": 12,

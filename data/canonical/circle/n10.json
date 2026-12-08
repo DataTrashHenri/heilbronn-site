@@ -94,7 +94,8 @@
  "references": [
   "friedman-circles",
   "mathworld-heilbronn",
-  "hendren-2026-disk10"
+  "hendren-2026-disk10",
+  "yang-2026-disk"
  ],
  "verify": {
   "n": 10,
