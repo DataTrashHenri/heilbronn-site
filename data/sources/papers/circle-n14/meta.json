@@ -1,0 +1,5 @@
+{
+ "ref": "H. Yang, Heilbronn's triangle problem in the disk: a certified n = 14 construction, with a census for 7 <= n <= 16, Zenodo (August 2026), doi:10.5281/zenodo.22091169",
+ "note": "exactly certified coordinates from the deposit (github.com/SeverinVisionary/heilbronn-records, disk/configs/circle_n14_converged.json), CC BY 4.0",
+ "value_fraction": "76715885771028939751784775506633485800988522351575884799934177551/1000000000000000000000000000000000000000000000000000000000000000000"
+}

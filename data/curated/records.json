@@ -1435,18 +1435,19 @@
   ]
  },
  "circle/11": {
-  "decimal": "0.03494193340280051",
+  "decimal": "0.036267629191",
   "lower_bound": true,
   "exact_text": null,
   "found": {
    "name": "David Cantrell",
-   "date": "2006–2007"
+   "date": "August 2006"
   },
   "proved": null,
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026)."
+   "Recorded on Erich Friedman's Packing Center page for circles, now offline; attribution as cited from its archived copy by Hendren (2026).",
+   "MathWorld lists 0.0349419…, a transcription error: Friedman's page gives .113+ for the unit-radius disk, i.e. 0.03627 per unit area (Yang, 2026)."
   ]
  },
  "circle/12": {
@@ -1470,7 +1471,7 @@
   "exact_text": null,
   "found": {
    "name": "David Cantrell",
-   "date": "2006–2007"
+   "date": "June 2007"
   },
   "proved": null,
   "trivial": false,
@@ -1485,7 +1486,7 @@
   "exact_text": null,
   "found": {
    "name": "David Cantrell",
-   "date": "2006–2007"
+   "date": "June 2007"
   },
   "proved": null,
   "trivial": false,
