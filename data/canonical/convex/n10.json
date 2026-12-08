@@ -60,16 +60,23 @@
   "exact_decimal": "0.0519930715229432002545036182708711660295373243",
   "poly_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mn>9088</mn><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>4928</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>708</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>44</mn><mi>x</mi><mo>+</mo><mn>1</mn></mrow></math>"
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": {
    "name": "David Cantrell",
    "date": "June 2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "December 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "hendren-2026-convex10",
+  "title": "E. Hendren, Ten points and their convex hull: a proof of optimality for Heilbronn's problem, Zenodo (December 2026)",
+  "url": "https://doi.org/10.5281/zenodo.24867190"
+ },
  "coordinates_source": {
   "kind": "external",
   "ref": "David Cantrell's Mathematica notebook UltimateHeilbronn.nb (2007), received September 2026",
@@ -89,9 +96,15 @@
   {
    "date": "2026-09-15",
    "text": "value identified as the smallest positive root of 9088A⁴ − 4928A³ + 708A² − 44A + 1 = 0.051993071522943… (this site, from the symmetry-reduced tie system)"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "computer-assisted proof of optimality by Ethan Hendren: the known configuration (David Cantrell, June 2007) is optimal and unique up to affine maps, with value the root of 9088x^4 - 4928x^3 + 708x^2 - 44x + 1 (0.0519930715229431952...); exact certificates with a one-command replay; AI-assisted, and so far replayed only by its author"
   }
  ],
- "references": [],
+ "references": [
+  "hendren-2026-convex10"
+ ],
  "verify": {
   "n": 10,
   "triples_checked": 120,

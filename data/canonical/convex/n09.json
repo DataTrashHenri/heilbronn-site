@@ -56,16 +56,23 @@
   "exact_decimal": "0.0640647523079416997628889229773599724292772168",
   "poly_mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mn>4636072741330</mn><msup><mi>x</mi><mn>14</mn></msup><mo>+</mo><mn>1774549666005</mn><msup><mi>x</mi><mn>13</mn></msup><mo>−</mo><mn>1233481443979</mn><msup><mi>x</mi><mn>12</mn></msup><mo>−</mo><mn>1367692325626</mn><msup><mi>x</mi><mn>11</mn></msup><mo>−</mo><mn>694825007492</mn><msup><mi>x</mi><mn>10</mn></msup><mo>+</mo><mn>38268929375</mn><msup><mi>x</mi><mn>9</mn></msup><mo>+</mo><mn>102061390459</mn><msup><mi>x</mi><mn>8</mn></msup><mo>+</mo><mn>123696372</mn><msup><mi>x</mi><mn>7</mn></msup><mo>−</mo><mn>5255868622</mn><msup><mi>x</mi><mn>6</mn></msup><mo>+</mo><mn>66844595</mn><msup><mi>x</mi><mn>5</mn></msup><mo>+</mo><mn>131075035</mn><msup><mi>x</mi><mn>4</mn></msup><mo>−</mo><mn>8755802</mn><msup><mi>x</mi><mn>3</mn></msup><mo>−</mo><mn>171936</mn><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>24711</mn><mi>x</mi><mo>+</mo><mn>2645</mn></mrow></math>"
  },
- "status": "record",
+ "status": "proven",
  "credit": {
   "found": {
    "name": "David Cantrell",
    "date": "June 2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "December 2026"
+  },
   "trivial": false
  },
- "proof": null,
+ "proof": {
+  "id": "hendren-2026-convex9",
+  "title": "E. Hendren, Nine points and their convex hull: a proof of optimality for Heilbronn's problem, Zenodo (December 2026)",
+  "url": "https://doi.org/10.5281/zenodo.24868606"
+ },
  "coordinates_source": {
   "kind": "reconstructed",
   "ref": "heilbronn-site exact tie-system solve",
@@ -87,9 +94,16 @@
   {
    "date": "2026-09-15",
    "text": "coordinates replaced by the exact tie-system solution (30 decimals); value identified as the smallest positive root of 4636072741330A¹⁴ + 1774549666005A¹³ − 1233481443979A¹² − 1367692325626A¹¹ − 694825007492A¹⁰ + 38268929375A⁹ + 102061390459A⁸ + 123696372A⁷ − 5255868622A⁶ + 66844595A⁵ + 131075035A⁴ − 8755802A³ − 171936A² − 24711A + 2645 = 0.064064752307941… (this site, from the symmetry-reduced tie system)"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "computer-assisted proof of optimality by Ethan Hendren: the known configuration (David Cantrell, June 2007) is optimal and unique up to affine maps, with value a root of an irreducible polynomial of degree 14 (0.0640647523079416997...); exact sign-word and certificate checks with a one-command replay, building on T. Stead's Lean-verified n = 8 value; AI-assisted, and so far replayed only by its author"
   }
  ],
- "references": [],
+ "references": [
+  "hendren-2026-convex9",
+  "hendren-2026-convex9-data"
+ ],
  "verify": {
   "n": 9,
   "triples_checked": 84,
