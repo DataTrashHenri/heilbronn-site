@@ -444,14 +444,26 @@
    }
   }
  },
- "circle/11": {
+ "circle/13": {
+  "credit": {
+   "found": {
+    "name": "Hanyu Yang",
+    "date": "August 2026"
+   }
+  },
   "notes": [
-   "Improves David Cantrell's value 0.0349419… (2006–2007) by 3.8%."
+   "Improves David Cantrell's June 2007 configuration (0.0272658…) by 0.037%: an exactly certified configuration from Hanyu Yang's disk census (August 2026). This site's search reached the same value independently in December 2026."
   ]
  },
- "circle/13": {
+ "circle/14": {
+  "credit": {
+   "found": {
+    "name": "Hanyu Yang",
+    "date": "August 2026"
+   }
+  },
   "notes": [
-   "Improves David Cantrell's value 0.0272659… (2006–2007) by 0.04%."
+   "Improves David Cantrell's June 2007 configuration (0.0241461…) by 1.13%: Hanyu Yang's exactly certified construction (August 2026), structurally different from Cantrell's. Found again independently by agunet with Claude (November 2026) and by Nathan Sudermann-Merx (December 2026)."
   ]
  }
 }

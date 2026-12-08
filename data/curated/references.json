@@ -262,6 +262,12 @@
    "id": "10.5281/zenodo.24883557",
    "url": "https://doi.org/10.5281/zenodo.24883557",
    "title": "E. Hendren, Verification package for \"Eleven points and their convex hull: a proof of optimality for Heilbronn's problem\", Zenodo dataset (December 2026)"
+  },
+  "yang-2026-disk": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.22091169",
+   "url": "https://doi.org/10.5281/zenodo.22091169",
+   "title": "H. Yang, Heilbronn's triangle problem in the disk: a certified n = 14 construction, with a census for 7 ≤ n ≤ 16, Zenodo (August 2026)"
   }
  },
  "by_config": {
@@ -379,46 +385,56 @@
   "circle/7": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "hendren-2026-disk8"
+   "hendren-2026-disk8",
+   "yang-2026-disk"
   ],
   "circle/8": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "hendren-2026-disk8"
+   "hendren-2026-disk8",
+   "yang-2026-disk"
   ],
   "circle/9": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "hendren-2026-disk9"
+   "hendren-2026-disk9",
+   "yang-2026-disk"
   ],
   "circle/10": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "hendren-2026-disk10"
+   "hendren-2026-disk10",
+   "yang-2026-disk"
   ],
   "circle/11": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "yang-2026-disk"
   ],
   "circle/12": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "yang-2026-disk"
   ],
   "circle/13": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "yang-2026-disk"
   ],
   "circle/14": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "yang-2026-disk"
   ],
   "circle/15": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "yang-2026-disk"
   ],
   "circle/16": [
    "friedman-circles",
-   "mathworld-heilbronn"
+   "mathworld-heilbronn",
+   "yang-2026-disk"
   ],
   "convex/9": [
    "hendren-2026-convex9",

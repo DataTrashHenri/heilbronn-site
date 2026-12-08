@@ -85,8 +85,9 @@ META = {
             "reports values π times larger.</p>"
             "<p>For n ≤ 7 the best configurations are the inscribed regular polygons; for "
             "n = 8 to 16 they were found by David Cantrell in 2006–2007 and collected on Erich "
-            "Friedman's Packing Center. This site's search improved n = 11 and 13 and gave first "
-            "entries for n = 17 to 26 (December 2026, lightly optimized). n = 3 is classical and "
+            "Friedman's Packing Center. Hanyu Yang's exactly certified census (August 2026) "
+            "improved n = 13 and 14. Entries beyond n = 16 date from December 2026 and have had "
+            "far less search. n = 3 is classical and "
             "n = 4 elementary (Hendren, 2026); the proofs for n = 8, 9 and 10 (Hendren, 2026) are "
             "AI-assisted computer searches whose certificates have so far been replayed only by "
             "their author.</p>"),
@@ -606,11 +607,13 @@ exact value for square n = 24.</li>
 — the original AlphaEvolve constructions (triangle n = 11, convex n = 13, 14).</li>
 <li>Published exact constructions from the proofs (see the bibliography).</li>
 <li>The circle values for n ≤ 16 come from Erich Friedman's Packing Center
-page for circles (2007, with many entries by David Cantrell), as preserved on
-MathWorld; the coordinates here are this site's re-derivations at those values,
-except n = 11 and 13, which this site's search improved. The first entries for
-n = 17 to 26 come from the same search (December 2026).
-Ethan Hendren's AI-assisted proofs cover the disk at n = 8, 9 and 10.</li>
+page for circles (2006–2007, nearly all entries by David Cantrell), as cited
+by Hanyu Yang and Ethan Hendren from its archived copy; MathWorld's
+transcription is wrong at n = 11. Hanyu Yang's exactly certified census
+(<a href="https://doi.org/10.5281/zenodo.22091169">Zenodo, August 2026</a>)
+improved n = 13 and 14. Most coordinates for n ≤ 16 are this site's
+re-derivations at the published values. Ethan Hendren's AI-assisted proofs
+cover the disk at n = 4, 8, 9 and 10.</li>
 <li>Local reconstruction: for configurations whose coordinates were never
 published (mostly David Cantrell's), we re-derive them by numerical
 optimization seeded from the record figures, and accept a reconstruction
