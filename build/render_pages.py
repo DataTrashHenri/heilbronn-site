@@ -68,7 +68,9 @@ META = {
             "in <em>any</em> convex region of unit area. Because any area outside the points' "
             "convex hull only decreases the normalized ratio, the optimal container is always "
             "the convex hull of the point set itself. The objective A is thus the minimal triangle "
-            "area divided by the convex hull area. Optimality has been established for n ≤ 8.</p>"),
+            "area divided by the convex hull area. Optimality has been established for n ≤ 11; "
+            "the proofs for n = 9, 10 and 11 (Hendren, 2026) are AI-assisted computer searches whose "
+            "certificates have so far been replayed only by their author.</p>"),
     },
     "circle": {
         "title": "The Heilbronn Problem for Circles",
