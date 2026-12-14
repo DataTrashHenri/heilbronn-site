@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
+  "ref": "Nathan Sudermann-Merx's square n=95 layout (tejstead/heilbronn-site#472); refined by Henri Roeck's 2026-12-14 three-seed Ryzen/SLP comparison, seed 241295, trial 7088.",
+  "credit": "Nathan Sudermann-Merx and Henri Roeck, December 2026",
+  "note": "The original layout was found by Nathan Sudermann-Merx. Henri Roeck polished that layout using successive linear programming with matched basin-hopping trials; this is a small refinement, not an independent discovery."
 }
