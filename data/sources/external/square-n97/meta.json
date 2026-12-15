@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 10829339723788519508, trial 26895, tunnel from elite reverse 22,38,65",
+  "ref": "Ryzen paired ten-minute search, seed 10829339723788519508, trial 43195, local from elite",
   "credit": "Henri Roeck, December 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+  "note": "Found in the campaign that immediately tried winning layouts at nearby sizes. The final improvement used a local move and successive linear programming."
 }
