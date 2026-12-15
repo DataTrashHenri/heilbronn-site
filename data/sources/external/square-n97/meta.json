@@ -1,5 +1,5 @@
 {
- "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
- "credit": "Ethan Hendren, December 2026",
- "note": "Improved configuration from computational search (+1.6726 % over the previous entry, which was seeded from a configuration by Henri Roeck). Coordinates are exact decimals."
+  "ref": "Ryzen numerical search, seed 10829339723788519508, trial 26895, tunnel from elite reverse 22,38,65",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
