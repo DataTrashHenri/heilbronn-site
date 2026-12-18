@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen paired ten-minute search, seed 10549295265171683700, trial 70121, insert from n095/best.txt",
+  "ref": "Ryzen numerical search, seed 10549295265171683700, trial 68666, projection parent=5328e1fb03f3f6cc0e7070822f71342c20f81aec18fc602a6dd06205183f073a target=22,38,64",
   "credit": "Henri Roeck, December 2026",
-  "note": "Both schedules found these coordinates by inserting one point into the saved 95-point configuration and refining with successive linear programming."
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
