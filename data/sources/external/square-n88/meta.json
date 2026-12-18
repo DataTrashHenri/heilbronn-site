@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 1298250218422139764, trial 6772, dense from campaign n=87 ticket 1150 add (0.15348451097887,0)",
-  "credit": "Henri Roeck, November 2026",
+  "ref": "Ryzen numerical search, seed 6796156918363838014, trial 0, crop from winner-neighbor n=90 ticket initial remove 84,85",
+  "credit": "Henri Roeck, December 2026",
   "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
