@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 8955997963895995209, trial 23389, global from elite",
+  "ref": "Ryzen numerical search, seed 8955997963895995209, trial 304815, grid-insert donor=da1de6ea2009 point=85 site=(0.00761904761905,0.613333333333) step=8 projection parent=060891cf662c target=36,62,80",
   "credit": "Henri Roeck, December 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

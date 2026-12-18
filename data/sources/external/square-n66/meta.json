@@ -1,5 +1,5 @@
 {
- "ref": "Ryzen numerical search, seed 5372367294817542805, trial 3375, polish from softmin-opencl parent=fd270870d3f507d23fce47cdb123e990a7beb9329d1f83f86c26d39fd2c18f83 batch=19 lane=8 size=32 steps=8 version=1",
- "credit": "Henri Roeck, December 2026",
- "note": "A triangle flip first improved the layout. Soft-min exploration on an Intel Arc B580 followed by successive linear programming on a Ryzen 7 9800X3D produced these coordinates. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 2.438e-14); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
+  "ref": "Ryzen numerical search, seed 5372367294817542805, trial 3320, projection parent=3d33c6c06730 target=16,17,29",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }

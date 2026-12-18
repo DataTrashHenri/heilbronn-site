@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen paired ten-minute search, seed 10829339723788519508, trial 43195, local from elite",
+  "ref": "Ryzen numerical search, seed 10829339723788519508, trial 39615, grid-insert donor=7fa12cdaf9b0 point=97 site=(0.00952380952381,0.666666666667) step=7 projection parent=3fdf40d7e7ab target=66,70,80",
   "credit": "Henri Roeck, December 2026",
-  "note": "Found in the campaign that immediately tried winning layouts at nearby sizes. The final improvement used a local move and successive linear programming."
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

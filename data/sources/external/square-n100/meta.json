@@ -1,5 +1,5 @@
 {
- "ref": "Heilbronn-Qwen-Lab n=100 attack, 2026-12-07 (run b-jit, seed 94101, 16 workers, CPU local-move search from a jittered start of the previous record)",
- "credit": "Henri Roeck, December 2026",
- "note": "Found by jittered-start local/elite search: the previous record was perturbed with per-point Gaussian noise, then run through the lab solver; the winner is a local move from elite (trial 7134). Beats the previous record by 0.1968%. Independently confirmed by a second 14,368-trial run from this configuration (run c-win) which did not improve further."
+  "ref": "Ryzen numerical search, seed 14069053748212424357, trial 23806, grid-insert donor=248b9851e58a point=100 site=(1.00095238095,0.287619047619) step=6 projection parent=63b669f4fafa target=60,91,94",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

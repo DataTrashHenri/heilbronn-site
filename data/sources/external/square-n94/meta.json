@@ -1,5 +1,5 @@
 {
- "ref": "Heilbronn-Qwen-Lab re-attack campaign 2026-12-08 (8-worker 15-min arm completed cleanly; seed 97194, Intel Arc B580 OpenCL dense screen + CPU local search), head-seeded from the current canonical configuration.",
- "credit": "Henri Roeck, December 2026",
- "note": "Beats the current main by 0.52836%; exact-verified with the lab verifier (rational arithmetic, all triples) and scripts/check_submission.py."
+  "ref": "Ryzen numerical search, seed 7106459582072553724, trial 21088, grid-insert donor=b08ae73a8012 point=94 site=(-0.0047619047619,0.664761904762) step=5 projection parent=68765b65ce87 target=25,40,63",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

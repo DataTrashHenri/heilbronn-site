@@ -1,5 +1,5 @@
 {
- "ref": "Ryzen numerical search, seed 3499081141116757113, trial 6350, flip from elite",
- "credit": "Henri Roeck, November 2026",
- "note": "Found by successive linear programming with point-set search moves in the unit square. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 7.059e-13); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
+  "ref": "Ryzen numerical search, seed 3499081141116757113, trial 7996, grid-swap donor=20b108c4754f point=20 site=(0.212380952381,0.00666666666667) step=6 projection parent=afa0833a39d5 target=22,39,61",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for a replacement point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

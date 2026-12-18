@@ -1,5 +1,5 @@
 {
- "ref": "Ryzen numerical search, seed 11286224311807297450, trial 36989, local from elite",
- "credit": "Henri Roeck, December 2026",
- "note": "Found by successive linear programming with point-set search moves in the unit square. Refined by Ethan Hendren, December 2026: exact refinement of this configuration (+0.4802 %), computational search with exact verification; coordinates truncated toward zero to 30 decimals; github.com/NERD-NEH007/heilbronn-discovery-lab."
+  "ref": "Ryzen numerical search, seed 11286224311807297450, trial 39871, grid-insert donor=0e21728f3a8d point=98 site=(1.00095238095,0.304761904762) step=9 projection parent=0f32210fa401 target=1,38,69",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }
