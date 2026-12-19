@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, deep-polish grid search, n=66 parent=d1514269ea6e",
+  "ref": "Ryzen numerical search, seed 5372367294817542805, trial 12835, projection parent=2ec0e05442c7 target=1,14,36",
   "credit": "Henri Roeck, December 2026",
   "note": "Found by successive linear programming with point-set search moves in the unit square."
 }

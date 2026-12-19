@@ -1,5 +1,5 @@
 {
-  "ref": "AI-assisted numerical search for Henri Roeck, 27 November 2026, using the published 80-point square of Nathan Sudermann-Merx: https://math.tejstead.com/heilbronn/square/80/",
-  "credit": "Henri Roeck, November 2026",
-  "note": "Added a point to the left of the published 80-point square using a search along line segments, refitted the hull and refined all points by successive linear programming."
+  "ref": "Ryzen numerical search, seed 13177754837317365047, trial 12935, projection parent=90e0857801d6 target=26,57,79",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }

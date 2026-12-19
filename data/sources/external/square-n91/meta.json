@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 15536522265161921759, trial 6254, global from elite",
+  "ref": "Ryzen numerical search, seed 15536522265161921759, trial 37579, flip from elite",
   "credit": "Henri Roeck, December 2026",
   "note": "Found by successive linear programming with point-set search moves in the unit square."
 }

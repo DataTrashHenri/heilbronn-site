@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 10829339723788519508, trial 39615, grid-insert donor=7fa12cdaf9b0 point=97 site=(0.00952380952381,0.666666666667) step=7 projection parent=3fdf40d7e7ab target=66,70,80",
+  "ref": "Ryzen numerical search, seed 10829339723788519508, trial 40759, grid-insert donor=afbe7bda2771 grid=1103 margin=0.02 penalty=7 depth=10 point=97 site=(0.300090661831,-0.00271985494107) step=9 projection parent=59418126b4de target=4,41,75",
   "credit": "Henri Roeck, December 2026",
   "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 2669009907328332748, trial 50544, exchange from elite",
+  "ref": "Ryzen numerical search, seed 2669009907328332748, trial 56280, projection parent=cb13f2b4e5ed target=21,63,73",
   "credit": "Henri Roeck, December 2026",
   "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
