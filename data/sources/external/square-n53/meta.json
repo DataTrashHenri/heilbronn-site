@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@7ff5783eb8, square n=51 (Nathan Sudermann-Merx).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search used a grid to add two points and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+  "ref": "Ryzen numerical search, seed 9465527669303956866, trial 3277, grid-insert donor=96af4dbb74d2 point=53 site=(1.02380952381,0.82) refined",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

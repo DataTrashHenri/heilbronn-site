@@ -1,5 +1,5 @@
 {
- "ref": "autoheilbronn v7 campaign; two independent exact rational verifiers",
- "credit": "Rhys Chappell, October 2026",
- "note": "Basin exploration followed by full-configuration optimization and exact rational verification. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 5.224e-13); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
+  "ref": "Ryzen numerical search, seed 5985269808976150786, trial 2613, grid-insert donor=6294ee85212d point=35 site=(0.450476190476,1.03428571429)",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

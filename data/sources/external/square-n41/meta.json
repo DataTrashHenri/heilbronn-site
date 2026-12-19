@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@ac048a5673, square n=42 (Shuaizhi Cheng).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search selected points for removal based on area deficits, rebuilt the configuration to reach 41 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+  "ref": "Ryzen numerical search, seed 2430842876572062783, trial 3, grid-swap donor=90412548cc5c point=5 site=(0.0371428571429,0.980952380952) step=5 projection parent=c76535627de4 target=12,16,38",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for a replacement point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }
