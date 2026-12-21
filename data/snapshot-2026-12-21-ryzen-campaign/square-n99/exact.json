@@ -1,0 +1,7 @@
+{
+ "minimal_polynomial": [
+  "-11604385458421728568817005329251",
+  "20000000000000000000000000000000000"
+ ],
+ "note": "Minimal polynomial of the exact minimum area 11604385458421728568817005329251/20000000000000000000000000000000000 for n=99 (rational because all coordinates are decimal rationals)."
+}
