@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@beeef73c3f, square n=75 (Henri Roeck).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search extended the grid beyond the boundary, ranked points by triangle area deficits, built the configuration to reach 76 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+  "ref": "Ryzen numerical search, seed 2669009907328332748, trial 75243, grid-insert donor=0bdf760f7684 grid=1484 margin=0.02 penalty=22 depth=16 point=76 site=(0.440700808625,-0.0128032345013) step=13 projection parent=63664f5869ad target=19,52,68",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }

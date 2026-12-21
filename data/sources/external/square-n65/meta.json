@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@63a125f0bf, square n=63 (Henri Roeck).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search extended the seed to 64 points and searched positions on a grid extending beyond the square, obtained an intermediate 65-point arrangement by partial rebuilding (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1), searched a grid for a new position for one point and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+  "ref": "Ryzen numerical search, seed 14953432166343647860, trial 81557, projection parent=d932e248f5f2 target=19,26,34",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }

@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@b14ec49, square n=100 (Henri Roeck).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search explored nearby order types by perturbing tight triples, resumed the grid search from an intermediate configuration at n=100 to relocate one point and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+  "ref": "Ryzen numerical search, seed 14069053748212424357, trial 46502, projection parent=5fe4c95b3ee7 target=66,70,79",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }

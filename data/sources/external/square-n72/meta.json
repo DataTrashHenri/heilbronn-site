@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, square n=72 (Henri Roeck).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search moved one point to another grid site and resumed the grid search from an intermediate configuration at n=72 to relocate one point. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+  "ref": "Ryzen numerical search, seed 8733315351523033154, trial 64076, projection parent=514bcb171881 target=14,15,39",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
