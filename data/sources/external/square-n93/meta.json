@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: basin hopping over neighbouring point counts, started from this site's published layouts, reaching n=93 from a 95-point layout of the same run by removing two points; annealed relocate/flip search with trust-region sequential linear programming",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Reached by removing two points from a 95-point layout of the same run, which itself started from this site's published layouts, and re-optimising. The minimum over all triples was checked in exact rational arithmetic; coordinates truncated toward zero to 32 decimals."
+  "ref": "Ryzen numerical search, seed 3652382204523840891, trial 40418, global from elite",
+  "credit": "Henri Roeck, December 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
