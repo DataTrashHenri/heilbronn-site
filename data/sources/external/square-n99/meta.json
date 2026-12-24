@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
+  "ref": "Ryzen numerical search, seed 5572394202073206935, trial 80807, grid-insert donor=9096cdbe2561 grid=1118 margin=0.035 penalty=12 depth=10 point=99 site=(-0.0232558139535,0.922182468694) step=10 projection parent=b8bc97dd3e8f target=56,64,85",
+  "credit": "Henri Roeck, December 2026",
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
 }
